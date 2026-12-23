@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-12-15 每日 AI 图文预览</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --ink: #1f2430;
+      --muted: #626b7c;
+      --accent: #1b4d6e;
+      --accent-soft: #e9f2f7;
+      --border: #e5e1d8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.8;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(246, 244, 239, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--accent);
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    button.copy-btn {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: transparent;
+    }
+    button.copy-btn:hover { filter: brightness(0.96); }
+    .container {
+      max-width: 760px;
+      margin: 28px auto 64px;
+      padding: 0 18px;
+    }
+    .article {
+      display: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 34px;
+      box-shadow: 0 8px 30px rgba(24, 34, 52, 0.05);
+    }
+    .article.active { display: block; }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 26px;
+      line-height: 1.4;
+      margin: 0 0 18px;
+      letter-spacing: -0.01em;
+    }
+    h2 {
+      font-size: 19px;
+      margin: 30px 0 12px;
+      padding-left: 12px;
+      border-left: 4px solid var(--accent);
+      line-height: 1.45;
+    }
+    p {
+      margin: 0 0 16px;
+      font-size: 16px;
+    }
+    ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    figure {
+      margin: 24px 0;
+      text-align: center;
+    }
+    figure img {
+      max-width: 100%;
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+    figcaption {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .callout {
+      background: #faf7f0;
+      border-left: 3px solid #c96b4b;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 18px 0;
+      font-size: 15px;
+    }
+    .hashtags {
+      color: var(--accent);
+      font-weight: 600;
+      margin-top: 20px;
+    }
+    @media (max-width: 600px) {
+      .article { padding: 24px 18px; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">2026-12-15 每日 AI 图文预览</div>
+    <div class="tabs">
+      <button id="tab-wechat" class="active" onclick="switchTab('wechat')">微信公众号版</button>
+      <button id="tab-xhs" onclick="switchTab('xhs')">小红书笔记版</button>
+      <button class="copy-btn" onclick="copyCurrent()">复制当前正文</button>
+    </div>
+  </div>
+
+  <main class="container">
+    <article id="panel-wechat" class="article active">
+      <span class="tag">微信公众号 · 2026-12-15</span>
+      <h1>12月15日推特AI圈都在刷什么：DeepSeek开源桌面操控、OpenAI语音接管Mac、Cloudflare狂卖79亿美元CPU</h1>
+
+      <p>过去 24 小时，海外 AI 圈的节奏突然提速了。如果说昨天大家还在反复讨论安全护栏，那今天（12 月 15 日）放出来的几条重磅消息，几乎全都指向同一个方向：<strong>Agent 已经从演示视频走进了日常桌面，而这波落地潮甚至开始改写底层算力账本。</strong></p>
+      <p>挑出今天最值得看的 4 条新动态，直接上干货。</p>
+
+      <h2>1. DeepSeek 放出 V4.1-Flash-1214：MIT 开源，原生支持并行工具调用和桌面操控</h2>
+      <p>DeepSeek 在 12 月 14 日低调丢出了一枚面向 Agent 场景的硬核更新——<strong>V4.1-Flash-1214</strong>。</p>
+      <p>最核心的变化有两点：一是<strong>并行工具调用（Parallel Tool Calling）</strong>，模型不用再像过去那样“调一个工具、等结果、再调下一个”，而是在单次往返里同时向多个独立工具发指令；二是原生补齐了 <strong>macOS 14+ 和 Windows 11 的桌面操控（Computer Use）</strong>能力，配上 <strong>1M tokens</strong> 长上下文，长链路任务终于不用频繁断片。</p>
+      <p>实测数据涨得非常直观：在 Terminal-Bench 4.1 上，它从今年 10 月旧版本的 <strong>39.2</strong> 一口气跳到了 <strong>61.1</strong>；在 OSWorld V2.1 无网子集里拿到 <strong>83.3</strong>。更关键的是，权重直接以 <strong>MIT 协议</strong>开源上线 Hugging Face，API 维持原价，且可以直接接入 Codex、Claude Code 和 OpenCode 环境。官方同时披露，这一版在训练中同时用到了英伟达 GPU 与华为昇腾 Ascend 950DT。</p>
+
+      <figure>
+        <img src="images/deepseek_bench.png" alt="DeepSeek V4.1-Flash-1214 核心跑分跃升" />
+        <figcaption>DeepSeek V4.1-Flash-1214 核心跑分跃升</figcaption>
+      </figure>
+
+      <p>对开发者来说，这意味着免费可商用的轻量开源模型，已经开始正面切入“能看屏幕、能并发调工具”的实战区间。</p>
+
+      <h2>2. OpenAI 推出 Skydive、Google 开放免费 Gemini Agent：桌面接管成了标配</h2>
+      <p>几乎在同一天，两大巨头也把消费级 Agent 推上了台面。</p>
+      <p><strong>OpenAI</strong> 在 macOS 版 ChatGPT 桌面端里上线了 <strong>Skydive</strong>——直接动嘴就能让 ChatGPT 接管你的 Mac 屏幕并完成点击、整理和执行操作。OpenAI 称它的执行速度比上一代 Computer Use 快了 <strong>10 倍以上</strong>。把“说话”和“直接操作电脑”之间的那层打字确认抹掉之后，很多琐碎的日常行政流程确实会顺滑很多，但屏幕级权限怎么管，也立刻变成了个人和企业都绕不开的新课题。</p>
+      <p>另一边，<strong>Google</strong> 面向美国、加拿大、澳大利亚和韩国四国推出了<strong>免费的 Gemini Agent</strong>，打通手机、网页和桌面端，可以在单一连续对话里直接联动日历等 Google 全家桶应用。不需要企业走冗长的采购流程，只要用着 Workspace 就能直接上手。</p>
+
+      <h2>3. Cloudflare 签下 7 年 86 亿美元神秘大单，主角竟然不是 GPU 而是 CPU</h2>
+      <p>今天基础设施圈最炸裂的一条新闻，来自 <strong>Cloudflare</strong>。</p>
+      <p>公司披露与一家未具名的美国 AI 公司签下了一份为期 7 年、总价值超过 <strong>86 亿美元</strong>的巨额合同（平均每年超 12 亿美元）。拆开细目看，最有意思的数字是：<strong>其中高达 79 亿美元买的是 CPU 算力基础设施</strong>，另外超过 7.5 亿美元是云服务承诺。为了承接这笔订单，Cloudflare 计划投入约 23 亿美元新增资本开支，直接由账上 51 亿美元的现金与证券储备覆盖。</p>
+
+      <figure>
+        <img src="images/cloudflare_deal.png" alt="Cloudflare 7年超86亿美元AI合同构成与财务覆盖" />
+        <figcaption>Cloudflare 7年超86亿美元AI合同构成与财务覆盖</figcaption>
+      </figure>
+
+      <div class="callout">过去两年提起 AI 算力，所有人盯着的全是 GPU。这笔 79 亿美元的 CPU 大单其实释放了一个很实在的行业信号：<strong>当数百万个 Agent 开始在云端同时跑沙盒、开浏览器、执行代码、做工具编排时，真正吃紧的不再只有大模型推理卡，还有海量并发的通用 CPU 容器。</strong></div>
+
+      <h2>4. 资本风向标：Anthropic 首批 3.03 亿股解禁入指，Perplexity 估值冲上 350 亿美元</h2>
+      <ul>
+        <li><strong>Anthropic</strong>：12 月 15 日迎来上市后的首批限售股解禁，最多释放 <strong>3.03 亿股</strong>（含 1.74 亿股 A 类股与 1.29 亿股 N 类股；招股书规划的全部 23 批解禁将持续到 2027 年 11 月 18 日）。几乎同步，公司刚在 12 月 14 日纳入罗素 1000 指数，并将于 12 月 21 日正式进入<strong>纳斯达克 100 指数</strong>（CoreWeave 等被调出）。</li>
+        <li><strong>Perplexity</strong>：CEO Aravind Srinivas 确认完成新一轮融资，估值从 2025 年 9 月的 <strong>200 亿美元</strong>跃升至 <strong>350 亿美元</strong>，英伟达参与了本轮投资，新增资金将重点投向由前线工程师直接驻场交付的企业级业务。</li>
+      </ul>
+
+      <figure>
+        <img src="images/capital_market.png" alt="Anthropic 首批解禁规模与 Perplexity 估值跃升" />
+        <figcaption>Anthropic 首批解禁规模与 Perplexity 估值跃升</figcaption>
+      </figure>
+
+      <h2>写在最后</h2>
+      <p>把今天这 4 条动态放在一起，画面非常立体：DeepSeek 用 MIT 协议拉低了桌面 Agent 的门槛，OpenAI 和 Google 把语音/跨应用接管做成免费或默认能力，Cloudflare 用 79 亿美元 CPU 合同印证了 Agent 并发基础设施的真实需求，而 Anthropic 跻身纳斯达克 100、Perplexity 冲上 350 亿美元估值，则说明资本正在为真正能跑进业务流的产品重新定价。</p>
+      <p>你准备先上手试一试 DeepSeek 新版、Skydive 语音控 Mac，还是免费的 Gemini Agent？评论区聊聊你最想让 Agent 帮你接管的第一个重复工作。</p>
+    </article>
+
+    <article id="panel-xhs" class="article">
+      <span class="tag">小红书笔记 · 2026-12-15</span>
+      <h1>12.15 AI圈炸锅！DeepSeek开源控桌面、OpenAI语音控Mac🔥</h1>
+
+      <p>今天海外AI圈更新太密了，全是能直接落地的狠活！<br />4条最新干货，1分钟刷完👇</p>
+
+      <h2>1️⃣ DeepSeek 开源新版本：能同时调多个工具，还能控桌面⚡</h2>
+      <ul>
+        <li><strong>并行工具调用</strong>：一次往返同时派发多个任务，告别干等</li>
+        <li><strong>原生桌面操控</strong>：支持 macOS 14+ 和 Windows 11</li>
+        <li><strong>MIT 协议开源</strong> + <strong>1M 上下文</strong>，API 不涨价</li>
+        <li>Terminal-Bench 4.1 从 <strong>39.2 飙到 61.1</strong>，OSWorld V2.1 拿到 <strong>83.3</strong>！</li>
+      </ul>
+      <figure>
+        <img src="images/deepseek_bench.png" alt="DeepSeek V4.1-Flash-1214 跑分对比" />
+        <figcaption>配图 1：DeepSeek V4.1-Flash-1214 核心跑分对比</figcaption>
+      </figure>
+
+      <h2>2️⃣ OpenAI 语音控 Mac，Google 免费发 Agent💻</h2>
+      <ul>
+        <li><strong>OpenAI Skydive</strong>：内置在 Mac 版 ChatGPT 里，直接动嘴就能控电脑，官方说比上一代快 <strong>10 倍以上</strong></li>
+        <li><strong>Google 免费 Gemini Agent</strong>：今天在美、加、澳、韩上线，手机/网页/桌面全打通，一条对话直接管日历和 Google 全家桶</li>
+      </ul>
+      <p>Agent 真的从极客玩具变成默认功能了。</p>
+
+      <h2>3️⃣ 反转！Cloudflare 签下 86 亿美元 AI 大单，79 亿买的竟是 CPU🤯</h2>
+      <ul>
+        <li>Cloudflare 披露和一家神秘美国 AI 公司签了 <strong>7 年超 86 亿美元</strong>大单</li>
+        <li><strong>79 亿美元</strong>专门买 <strong>CPU 算力基础设施</strong>（占九成以上！），年均超 <strong>12 亿美元</strong></li>
+      </ul>
+      <div class="callout">为什么抢 CPU？因为海量 Agent 同时开沙盒、跑代码、调工具，最吃并发的其实是 CPU 容器！</div>
+      <figure>
+        <img src="images/cloudflare_deal.png" alt="Cloudflare 86亿美元算力大单拆解" />
+        <figcaption>配图 2：Cloudflare 86亿美元算力大单拆解</figcaption>
+      </figure>
+
+      <h2>4️⃣ 资本大动作：Anthropic 入纳指100，Perplexity 估值 350 亿美元📈</h2>
+      <ul>
+        <li><strong>Anthropic</strong>：今日首批解禁最多 <strong>3.03 亿股</strong>，刚进罗素1000，12月21日正式纳入<strong>纳斯达克100指数</strong></li>
+        <li><strong>Perplexity</strong>：英伟达参投新一轮，估值从 200 亿涨到 <strong>350 亿美元</strong>（+75%），全力冲刺企业级市场</li>
+      </ul>
+      <figure>
+        <img src="images/capital_market.png" alt="Anthropic解禁与Perplexity估值跃升" />
+        <figcaption>配图 3：Anthropic 解禁与 Perplexity 估值跃升</figcaption>
+      </figure>
+
+      <p>💬 <strong>今日互动</strong>：如果 AI 能完全接管你的电脑，你最想把哪件每天重复的破事交给它？评论区说说👇</p>
+      <p class="hashtags">#AI资讯 #DeepSeek #OpenAI #AIAgent #大模型 #科技前沿 #每日AI速递</p>
+    </article>
+  </main>
+
+  <script>
+    let current = 'wechat';
+    function switchTab(name) {
+      current = name;
+      document.getElementById('tab-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('tab-xhs').classList.toggle('active', name === 'xhs');
+      document.getElementById('panel-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('panel-xhs').classList.toggle('active', name === 'xhs');
+    }
+    async function copyCurrent() {
+      const panel = document.getElementById('panel-' + current);
+      const text = panel.innerText.trim();
+      try {
+        await navigator.clipboard.writeText(text);
+        const btn = document.querySelector('.copy-btn');
+        const old = btn.textContent;
+        btn.textContent = '已复制 ✓';
+        setTimeout(() => btn.textContent = old, 1600);
+      } catch (e) {
+        alert('复制失败，请手动选中正文复制。');
+      }
+    }
+  </script>
+</body>
+</html>

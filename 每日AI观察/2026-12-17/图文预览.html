@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-12-17 每日 AI 图文预览</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --ink: #1f2430;
+      --muted: #626b7c;
+      --accent: #1b4d6e;
+      --accent-soft: #e9f2f7;
+      --border: #e5e1d8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.8;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(246, 244, 239, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--accent);
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    button.copy-btn {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: transparent;
+    }
+    button.copy-btn:hover { filter: brightness(0.96); }
+    .container {
+      max-width: 760px;
+      margin: 28px auto 64px;
+      padding: 0 18px;
+    }
+    .article {
+      display: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 34px;
+      box-shadow: 0 8px 30px rgba(24, 34, 52, 0.05);
+    }
+    .article.active { display: block; }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 26px;
+      line-height: 1.4;
+      margin: 0 0 18px;
+      letter-spacing: -0.01em;
+    }
+    h2 {
+      font-size: 19px;
+      margin: 30px 0 12px;
+      padding-left: 12px;
+      border-left: 4px solid var(--accent);
+      line-height: 1.45;
+    }
+    p {
+      margin: 0 0 16px;
+      font-size: 16px;
+    }
+    ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    figure {
+      margin: 24px 0;
+      text-align: center;
+    }
+    figure img {
+      max-width: 100%;
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+    figcaption {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .callout {
+      background: #faf7f0;
+      border-left: 3px solid #c96b4b;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 18px 0;
+      font-size: 15px;
+    }
+    .hashtags {
+      color: var(--accent);
+      font-weight: 600;
+      margin-top: 20px;
+    }
+    @media (max-width: 600px) {
+      .article { padding: 24px 18px; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">2026-12-17 每日 AI 图文预览</div>
+    <div class="tabs">
+      <button id="tab-wechat" class="active" onclick="switchTab('wechat')">微信公众号版</button>
+      <button id="tab-xhs" onclick="switchTab('xhs')">小红书笔记版</button>
+      <button class="copy-btn" onclick="copyCurrent()">复制当前正文</button>
+    </div>
+  </div>
+
+  <main class="container">
+    <article id="panel-wechat" class="article active">
+      <span class="tag">微信公众号 · 2026-12-17</span>
+      <h1>12月17日推特AI圈都在刷什么：Google“闭门”安全模型48小时挖出百个0-day、Replit收购Cline、Google吃下10亿美元罚单</h1>
+
+      <p>过去 24 小时，海外 AI 圈的新闻密度直接拉满。从 Google 专门给网络防御打造的“闭门”前沿模型，到明星开源编程工具 Cline 被收编，再到穿戴式 Agent 真正戴上眼镜、监管罚单创下历史纪录——今天（12 月 17 日）的 4 条主线，每一条都够硬核。</p>
+
+      <h2>1. Google 发布网络防御模型 Gemini Titanium：一口气挖出 140 个 Chromium 未知漏洞</h2>
+      <p>12 月 16 日，Google 推出了专攻网络防御的前沿模型 <strong>Gemini Titanium</strong>，而且发布完直接“把门锁上了”。</p>
+      <p>实测战绩非常惊人：它在 Chromium 代码库里挖出了 <strong>140 个此前未知的漏洞</strong>；5 支外部安全研究团队拿到它仅测试 <strong>48 小时</strong>，就在关键系统里报出了<strong>超过 100 个 0-day 漏洞</strong>。</p>
+      <p>正因为能力太锋利，Google 没有对公众开放，只向通过审核的 <strong>Fairwind Beacon</strong> 级别客户开放调用，API 定价为<strong>输入 $6 / 百万 tokens、输出 $30 / 百万 tokens</strong>。</p>
+
+      <figure>
+        <img src="images/gemini_titanium_vulns.png" alt="Google Gemini Titanium 漏洞挖掘战绩与审核制 API 定价" />
+        <figcaption>Google Gemini Titanium 漏洞挖掘战绩与审核制 API 定价</figcaption>
+      </figure>
+
+      <h2>2. Replit 全股票收购 Cline：开源继续，但托管额度明年 1 月 15 日关停</h2>
+      <p>12 月 16 日，<strong>Replit</strong> 宣布以全股票方式收购开源编程助手 <strong>Cline</strong>，交易估值据报接近 Cline 最近一轮的 <strong>1.1 亿美元</strong>，这也是 Replit 迄今为止第四笔、规模最大的一笔收购。</p>
+      <div class="callout">
+        <strong>开发者注意事项</strong>：Cline 本体继续保持 <strong>Apache 2.0 开源</strong>，VS Code、JetBrains、CLI 和桌面客户端照常运行；但托管侧服务（<strong>credits 额度、ClinePass 和账号登录</strong>）将于 <strong>2027 年 1 月 15 日</strong>正式停止，手里还有余额的朋友记得提前迁移或切回自有 API Key。
+      </div>
+
+      <h2>3. Meta Muse AI Agent 登陆智能眼镜，美国开启公测</h2>
+      <p>12 月 16 日起，Meta 开始面向美国用户公测 <strong>Meta 智能眼镜版 Muse Agent</strong>。用户可以用自定义唤醒词直接呼出它，它能调动眼镜摄像头和麦克风，在后台处理任务，做完再主动回报——全程不用掏手机。</p>
+      <p>相比之前的语音问答，Muse 补齐了三块核心拼图：更深的个性化、<strong>跨设备对话记忆同步</strong>，以及<strong>第三方服务连接器</strong>（支持边看边买、预约服务、记录饮食和健身指导）。涉及敏感数据时仍需解锁手机确认，且遮挡或篡改录制提示 LED 灯会自动禁用摄像头。</p>
+
+      <h2>4. 监管重锤与算力震荡：Google 10 亿美元和解 FTC，英伟达 49 天蒸发 3 万亿</h2>
+      <ul>
+        <li><strong>Google 支付 10 亿美元与 FTC 达成和解</strong>：针对未经家长同意向 13 岁以下儿童默认提供 Gemini 的指控，Google 同意支付 <strong>10 亿美元</strong>（创下 COPPA 法案迄今最高和解金）。全球 K-12 学校管理员将获得<strong>关闭搜索 AI 的开关</strong>（不含 AI Overviews、AI Mode 和 Lens），家长也可在 Family Link 中同步开启。</li>
+        <li><strong>四州总检察长联合起诉 9 家 AI 公司</strong>：美国四个州的跨党派总检察长提起联邦诉讼，将 OpenAI、Google、Anthropic、Meta、SpaceX 及 4 家中国 AI 公司告上法庭，主张前沿 AI 开发属于“异常危险活动”，要求建立独立监督。</li>
+      </ul>
+
+      <figure>
+        <img src="images/deals_and_fines.png" alt="12月17日 AI 圈三笔关键数字：算力融资、天价罚单与工具并购" />
+        <figcaption>12月17日 AI 圈三笔关键数字：算力融资、天价罚单与工具并购</figcaption>
+      </figure>
+
+      <p><strong>Anthropic 拟筹 170 亿美元买芯片，英伟达市值 49 天蒸发 3 万亿</strong>：据 Bloomberg 报道，Anthropic 正与 Apollo、Blackstone 和高盛洽谈约 <strong>170 亿美元</strong>债务融资采购英伟达芯片（英伟达提供最高 25% 残值担保）。与此同时，自 10 月 6 日高点以来，英伟达在短短 49 个交易日里市值蒸发约 <strong>3 万亿美元</strong>（日均蒸发 611 亿美元），回落至约 <strong>2.9 万亿美元</strong>。</p>
+
+      <figure>
+        <img src="images/nvidia_market_cap.png" alt="英伟达 49 个交易日市值回调对比" />
+        <figcaption>英伟达 49 个交易日市值回调对比</figcaption>
+      </figure>
+
+      <h2>写在最后</h2>
+      <p>12 月中旬这几天，AI 行业像被按下了双倍速：一边是 Gemini Titanium 这种 48 小时挖出上百个 0-day 的前沿能力，另一边是 10 亿美元监管罚单、Cline 被巨头收编、以及 3 万亿美元级别的估值再定价。</p>
+      <p>你觉得给孩子和学校留一个“一键关闭 AI 搜索”的开关，是不是所有 AI 产品下一步都该标配的选项？评论区聊聊你的看法。</p>
+    </article>
+
+    <article id="panel-xhs" class="article">
+      <span class="tag">小红书笔记 · 2026-12-17</span>
+      <h1>12.17 AI圈炸裂！谷歌模型48小时挖百个漏洞、Cline被收购🔥</h1>
+
+      <p>今天海外AI圈大瓜不断，技术、并购、硬件、天价罚单全齐了！<br />4条最新干货，1分钟刷完👇</p>
+
+      <h2>1️⃣ Google 发“闭门”安全模型 Gemini Titanium🛡️</h2>
+      <ul>
+        <li>一口气挖出 <strong>140 个</strong> Chromium 未知漏洞</li>
+        <li>5 支研究团队仅测试 <strong>48 小时</strong>，就在关键系统挖出 <strong>100+ 个 0-day 漏洞</strong></li>
+        <li>仅限审核制 Fairwind Beacon 客户调用（输入 $6 / 输出 $30 每百万 tokens）</li>
+      </ul>
+      <figure>
+        <img src="images/gemini_titanium_vulns.png" alt="Gemini Titanium 漏洞挖掘战绩与定价" />
+        <figcaption>配图 1：Gemini Titanium 漏洞挖掘战绩与定价</figcaption>
+      </figure>
+
+      <h2>2️⃣ 开源编程神器 Cline 被 Replit 收购⚠️用过必看截止日</h2>
+      <ul>
+        <li>Replit 以全股票收购 Cline（估值近 <strong>1.1 亿美元</strong>）</li>
+        <li>✅ Apache 2.0 开源保留，VS Code / JetBrains / CLI 插件照常能用</li>
+        <li>⏰ <strong>关键提醒</strong>：托管服务（credits 额度、ClinePass、账号登录）将于 <strong>2027年1月15日关停</strong>，有余额的记得早点用完或切自有 API Key！</li>
+      </ul>
+
+      <h2>3️⃣ Meta 智能眼镜正式接入 Muse AI Agent🕶️</h2>
+      <ul>
+        <li>12月16日起美国开启公测，自定义唤醒词调眼镜摄像头+麦克风，<strong>后台干活完事汇报</strong></li>
+        <li>支持<strong>跨设备记忆同步</strong> + <strong>第三方连接器</strong>（边看边买、预约、记饮食）</li>
+        <li>遮挡录制提示灯会自动禁用摄像头，敏感操作仍需解锁手机确认</li>
+      </ul>
+
+      <h2>4️⃣ 10亿美元天价罚单 + 英伟达 49 天蒸发 3 万亿💸</h2>
+      <ul>
+        <li><strong>Google 赔 10 亿美元和解 FTC</strong>：创 COPPA 最高罚单！全球 K-12 学校和家长今后可<strong>一键关闭 Google 搜索里的 AI 功能</strong></li>
+        <li><strong>Anthropic 拟融资 170 亿美元</strong>买英伟达芯片；英伟达自 10 月 6 日以来 49 个交易日市值蒸发约 <strong>3 万亿美元</strong>（日均 611 亿），回落至 <strong>2.9 万亿</strong></li>
+      </ul>
+      <figure>
+        <img src="images/deals_and_fines.png" alt="12月17日AI圈关键金额对比" />
+        <figcaption>配图 2：12月17日 AI 圈关键金额对比</figcaption>
+      </figure>
+      <figure>
+        <img src="images/nvidia_market_cap.png" alt="英伟达49个交易日市值回调" />
+        <figcaption>配图 3：英伟达 49 个交易日市值回调</figcaption>
+      </figure>
+
+      <p>💬 <strong>今日互动</strong>：你现在写代码还在用 Cline 吗？还是已经切到 Cursor / Claude Code 了？评论区说说👇</p>
+      <p class="hashtags">#AI资讯 #Google #Cline #Meta智能眼镜 #英伟达 #AIAgent #每日AI速递</p>
+    </article>
+  </main>
+
+  <script>
+    let current = 'wechat';
+    function switchTab(name) {
+      current = name;
+      document.getElementById('tab-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('tab-xhs').classList.toggle('active', name === 'xhs');
+      document.getElementById('panel-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('panel-xhs').classList.toggle('active', name === 'xhs');
+    }
+    async function copyCurrent() {
+      const panel = document.getElementById('panel-' + current);
+      const text = panel.innerText.trim();
+      try {
+        await navigator.clipboard.writeText(text);
+        const btn = document.querySelector('.copy-btn');
+        const old = btn.textContent;
+        btn.textContent = '已复制 ✓';
+        setTimeout(() => btn.textContent = old, 1600);
+      } catch (e) {
+        alert('复制失败，请手动选中正文复制。');
+      }
+    }
+  </script>
+</body>
+</html>

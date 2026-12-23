@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-12-16 每日 AI 图文预览</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --ink: #1f2430;
+      --muted: #626b7c;
+      --accent: #1b4d6e;
+      --accent-soft: #e9f2f7;
+      --border: #e5e1d8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.8;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(246, 244, 239, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--accent);
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    button.copy-btn {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: transparent;
+    }
+    button.copy-btn:hover { filter: brightness(0.96); }
+    .container {
+      max-width: 760px;
+      margin: 28px auto 64px;
+      padding: 0 18px;
+    }
+    .article {
+      display: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 34px;
+      box-shadow: 0 8px 30px rgba(24, 34, 52, 0.05);
+    }
+    .article.active { display: block; }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 26px;
+      line-height: 1.4;
+      margin: 0 0 18px;
+      letter-spacing: -0.01em;
+    }
+    h2 {
+      font-size: 19px;
+      margin: 30px 0 12px;
+      padding-left: 12px;
+      border-left: 4px solid var(--accent);
+      line-height: 1.45;
+    }
+    p {
+      margin: 0 0 16px;
+      font-size: 16px;
+    }
+    ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    figure {
+      margin: 24px 0;
+      text-align: center;
+    }
+    figure img {
+      max-width: 100%;
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+    figcaption {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .callout {
+      background: #faf7f0;
+      border-left: 3px solid #c96b4b;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 18px 0;
+      font-size: 15px;
+    }
+    .hashtags {
+      color: var(--accent);
+      font-weight: 600;
+      margin-top: 20px;
+    }
+    @media (max-width: 600px) {
+      .article { padding: 24px 18px; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">2026-12-16 每日 AI 图文预览</div>
+    <div class="tabs">
+      <button id="tab-wechat" class="active" onclick="switchTab('wechat')">微信公众号版</button>
+      <button id="tab-xhs" onclick="switchTab('xhs')">小红书笔记版</button>
+      <button class="copy-btn" onclick="copyCurrent()">复制当前正文</button>
+    </div>
+  </div>
+
+  <main class="container">
+    <article id="panel-wechat" class="article active">
+      <span class="tag">微信公众号 · 2026-12-16</span>
+      <h1>12月16日推特AI圈都在刷什么：Anthropic 5300人背后跑着4.3万个Agent、Google发“输出0元”决策模型、纽约时报牵手谷歌</h1>
+
+      <p>今天（12 月 16 日）海外 AI 圈刷屏的几条消息，读完最大的感受只有一句话：<strong>AI 已经不再只是“帮个人写写东西”的副驾驶，而是正在改写整个组织的人员配比、软件架构和行业定价权。</strong></p>
+      <p>挑出过去 24 小时最有信息量的 4 条新动态，带数据直接拆解。</p>
+
+      <h2>1. Anthropic 晒出内部底牌：5,300 名员工，随时跑着 43,000 个 Agent</h2>
+      <p>大家都在聊“一人公司”和“多 Agent 协同”，今天 Anthropic 直接把自己内部的真实运行数据摊开了。</p>
+      <p>截至 2026 年 10 月，Anthropic 内部最核心的 Agent 平台上，<strong>任意时刻同时在线运行的 Agent 数量约 43,000 个</strong>——而公司总员工数约 <strong>5,300 人</strong>，人机比例已经超过 <strong>1 : 8</strong>。对比今年 8 月的 30,000 个，短短两个月又涨了 43%。</p>
+      <p>更狠的是产出占比：Anthropic 合并进代码库的所有改动里，<strong>超过 90% 已经由 Agent 编写</strong>；<strong>72%</strong> 的 Agent 不是单打独斗，而是以 <strong>10 个以上的小队</strong>形式分工协作；一个新上线的编程 Agent，中位只需要 <strong>3 天</strong>就能合入自己的第一笔正式代码。</p>
+
+      <figure>
+        <img src="images/anthropic_agents.png" alt="Anthropic 内部 Agent 实况：5300名员工背后跑着43000个Agent" />
+        <figcaption>Anthropic 内部 Agent 实况：5,300 名员工背后跑着 43,000 个 Agent</figcaption>
+      </figure>
+
+      <div class="callout">当一家前沿科技公司自己把 90% 以上的代码交付交给 Agent 小队时，软件工程师的核心工作重心，已经彻底转向了拆解需求、设计验收标准和把控系统边界。</div>
+
+      <h2>2. Google 12月15日连发两款新品：一款“输出 0 元”，一款“先写曲谱再编曲”</h2>
+      <ul>
+        <li><strong>Gemini Decision 2（决策模型，输出完全免费）</strong>：不再慢吞吞生成一段文字，而是单步直接返回各个选项的概率得分，端到端延迟压到 <strong>120–170 毫秒</strong>，支持 <strong>256K</strong> 上下文，在 Artificial Analysis Decision Index 拿到 <strong>79 分</strong>。定价更狠：<strong>输入 $0.10 / 百万 tokens，输出 $0</strong>，且同一次请求不管挂多少个问题，输入只按一次计费。</li>
+        <li><strong>Lyria 4（结构化音乐模型）</strong>：渲染音频前先规划<strong>带时间戳的完整歌曲结构大纲</strong>，输出 <strong>48kHz、最长 5 分钟</strong>成品音频；支持原地重写段落、提取或替换分轨（stems）、保留旋律和人声直接切曲风，还能保留原歌手音色把歌词翻译成 <strong>6 种语言</strong>，全线带 SynthID 水印。</li>
+      </ul>
+
+      <h2>3. 纽约时报与 Google 签下多年期 AI 授权，另一边告 OpenAI 的官司照打不误</h2>
+      <p>12 月 15 日，<strong>纽约时报（The New York Times）</strong>宣布扩大与 <strong>Google</strong> 的商业合作，签署了一份多年期 AI 内容授权协议，覆盖<strong>实时 AI 摘要与模型训练</strong>（具体金额未公开）。这是纽约时报继亚马逊之后签下的第二份重量级 AI 授权大单——而与此同时，它起诉 OpenAI 侵权的诉讼仍在推进。</p>
+      <p>头部传统媒体对 AI 公司的态度已经非常务实：<strong>不是反 AI，而是反“白嫖”</strong>。谁愿意坐下来签长期商业授权，谁就能拿到实时高质量语料；不签协议的，就继续在法庭上见。</p>
+
+      <h2>4. 普华永道调研 3,000 名投资者：35% 决策前先问 AI，但 69% 喊着“该降费了”</h2>
+      <p>普华永道（PwC）今天发布的《2026 全球财富管理变革报告》（覆盖 39 个国家 200 家财富管理机构和 3,000 名个人投资者），把普通人对 AI 的真实心态照得一清二楚。</p>
+      <p><strong>35%</strong> 的投资者在做重大财务决策前会先问 AI，<strong>42%</strong> 愿意把“投资组合再平衡”这类标准化操作全权交给 AI；但一旦涉及人生大账，信任度断崖式下跌——只有 <strong>16%</strong> 愿意完全信任纯 AI 理财顾问，退休收入规划只剩 <strong>14%</strong>，遗产规划 <strong>10%</strong>，继承或出售企业跌到 <strong>7%</strong>。</p>
+
+      <figure>
+        <img src="images/pwc_investor_trust.png" alt="普华永道全球3000名投资者调研：决策越重越不敢全交给AI" />
+        <figcaption>普华永道全球 3,000 名投资者调研：决策越重，越不敢全交给 AI</figcaption>
+      </figure>
+
+      <p>更扎心的是账本上的错位：已经有 <strong>71%</strong> 的财富管理机构在日常使用或试点 AI，<strong>69%</strong> 的投资者理所当然地认为“既然你们用 AI 降了本，服务费也该降下来”——结果调研显示，<strong>目前只有 6% 的机构真正在用 AI 给客户降价</strong>。</p>
+
+      <figure>
+        <img src="images/pwc_fee_gap.png" alt="AI降本的钱流向了哪里：69%与6%的落差" />
+        <figcaption>财富管理行业的“69% vs 6%”降费错位</figcaption>
+      </figure>
+
+      <h2>写在最后</h2>
+      <p>从 Anthropic 1 : 8 的人机比例，到 Google 把决策模型做成毫秒级且输出免费，再到普华永道报告里“69% 想降费 vs 6% 真降价”的博弈，今天这 4 条消息拼出了 2026 年底最真实的 AI 图景：<strong>技术渗透已经远远跑在商业模式重塑前面，下一步谁能把效率红利真正变成客户看得见的价值，谁才能把牌局稳住。</strong></p>
+      <p>如果是你，你会放心把日常理财组合交给 AI 自动调仓吗？评论区聊聊你的底线在哪。</p>
+    </article>
+
+    <article id="panel-xhs" class="article">
+      <span class="tag">小红书笔记 · 2026-12-16</span>
+      <h1>12.16 AI圈大新闻！Anthropic人均8个Agent、谷歌发0元输出模型🔥</h1>
+
+      <p>今天海外AI圈全是真数据、真产品，没有一句废话！<br />4条最新干货，1分钟刷完👇</p>
+
+      <h2>1️⃣ Anthropic 内部数据曝光：5300人背后跑着4.3万个Agent🤖</h2>
+      <ul>
+        <li>截至10月，平台随时在线运行约 <strong>43,000 个 Agent</strong>（对应约 5,300 名员工，<strong>人均 8 个</strong>！）</li>
+        <li>合并进主干的代码里，<strong>超过 90% 由 Agent 编写</strong></li>
+        <li><strong>72%</strong> 的 Agent 是 10 个以上组队干活，新 Agent 平均 <strong>3 天</strong>就能合入第一笔代码</li>
+      </ul>
+      <figure>
+        <img src="images/anthropic_agents.png" alt="Anthropic内部Agent运行数据" />
+        <figcaption>配图 1：Anthropic 内部 Agent 运行实况</figcaption>
+      </figure>
+
+      <h2>2️⃣ Google 连发两款神仙模型：一个输出免费，一个先写曲谱🎵</h2>
+      <ul>
+        <li><strong>Gemini Decision 2</strong>：专做判断/路由的“决策模型”，直接返回选项概率，延迟仅 <strong>120–170 毫秒</strong>，支持 256K 上下文，<strong>输入 $0.10/百万tokens，输出完全免费（$0）</strong>！</li>
+        <li><strong>Lyria 4</strong>：音乐生成新模型，先写带时间戳的完整曲谱大纲再渲染 <strong>48kHz、最长5分钟</strong>音频，支持局部重写、换乐器分轨、切曲风，还能保留原声翻唱 <strong>6 种语言</strong>！</li>
+      </ul>
+
+      <h2>3️⃣ 纽约时报牵手 Google 签多年期 AI 授权📰</h2>
+      <p>12月15日，纽约时报宣布扩大与 Google 合作，签署多年期 AI 内容授权协议，覆盖实时 AI 摘要与模型训练（继亚马逊后的第二份大单）。另一边，纽约时报告 OpenAI 的官司还在继续——媒体不是反 AI，只是反白嫖。</p>
+
+      <h2>4️⃣ 普华永道调研 3000 名投资者：决策越重，越不敢全信AI💰</h2>
+      <ul>
+        <li><strong>35%</strong> 投资者做重大财务决策前会先问 AI，<strong>42%</strong> 愿意让 AI 做组合再平衡</li>
+        <li>到了退休规划只剩 <strong>14%</strong>、遗产规划 <strong>10%</strong>、卖公司/继承仅 <strong>7%</strong>，只有 <strong>16%</strong> 信任纯 AI 顾问</li>
+        <li>最扎心：<strong>71%</strong> 的机构已经在用 AI，<strong>69%</strong> 的投资者期待降费，但真正用 AI 降价的机构只有 <strong>6%</strong>！</li>
+      </ul>
+      <figure>
+        <img src="images/pwc_investor_trust.png" alt="普华永道投资者AI信任度调研" />
+        <figcaption>配图 2：普华永道投资者 AI 信任度断层</figcaption>
+      </figure>
+      <figure>
+        <img src="images/pwc_fee_gap.png" alt="财富管理机构AI降费预期落差" />
+        <figcaption>配图 3：财富管理机构 AI 降费预期落差</figcaption>
+      </figure>
+
+      <p>💬 <strong>今日互动</strong>：如果银行或理财机构用了 AI 帮你管钱，你觉得管理费应该打几折？评论区聊聊👇</p>
+      <p class="hashtags">#AI资讯 #Anthropic #Google #AIAgent #大模型 #理财 #每日AI速递</p>
+    </article>
+  </main>
+
+  <script>
+    let current = 'wechat';
+    function switchTab(name) {
+      current = name;
+      document.getElementById('tab-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('tab-xhs').classList.toggle('active', name === 'xhs');
+      document.getElementById('panel-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('panel-xhs').classList.toggle('active', name === 'xhs');
+    }
+    async function copyCurrent() {
+      const panel = document.getElementById('panel-' + current);
+      const text = panel.innerText.trim();
+      try {
+        await navigator.clipboard.writeText(text);
+        const btn = document.querySelector('.copy-btn');
+        const old = btn.textContent;
+        btn.textContent = '已复制 ✓';
+        setTimeout(() => btn.textContent = old, 1600);
+      } catch (e) {
+        alert('复制失败，请手动选中正文复制。');
+      }
+    }
+  </script>
+</body>
+</html>

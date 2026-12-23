@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-12-18 每日 AI 图文预览</title>
+  <style>
+    :root { --bg:#f6f4ef; --card:#fff; --ink:#1f2430; --muted:#626b7c; --accent:#1b4d6e; --accent-soft:#e9f2f7; --border:#e5e1d8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+    .topbar { position:sticky; top:0; z-index:10; background:rgba(246,244,239,0.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .brand { font-weight:700; font-size:16px; color:var(--accent); }
+    .tabs { display:flex; gap:8px; }
+    button { border:1px solid var(--border); background:var(--card); color:var(--ink); padding:8px 16px; border-radius:999px; font-size:14px; font-weight:600; cursor:pointer; transition:all .15s ease; }
+    button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    button.copy-btn { background:var(--accent-soft); color:var(--accent); border-color:transparent; }
+    .container { max-width:760px; margin:28px auto 64px; padding:0 18px; }
+    .article { display:none; background:var(--card); border:1px solid var(--border); border-radius:18px; padding:36px 34px; box-shadow:0 8px 30px rgba(24,34,52,0.05); }
+    .article.active { display:block; }
+    .tag { display:inline-block; font-size:12px; font-weight:600; color:var(--accent); background:var(--accent-soft); padding:3px 10px; border-radius:999px; margin-bottom:12px; }
+    h1 { font-size:26px; line-height:1.4; margin:0 0 18px; }
+    h2 { font-size:19px; margin:30px 0 12px; padding-left:12px; border-left:4px solid var(--accent); line-height:1.45; }
+    p { margin:0 0 16px; font-size:16px; }
+    ul { margin:0 0 16px; padding-left:20px; }
+    li { margin-bottom:8px; }
+    figure { margin:24px 0; text-align:center; }
+    figure img { max-width:100%; border-radius:12px; display:block; margin:0 auto; box-shadow:0 4px 16px rgba(0,0,0,0.06); }
+    figure.cover-xhs img { max-width:420px; }
+    figcaption { font-size:13px; color:var(--muted); margin-top:8px; }
+    .callout { background:#faf7f0; border-left:3px solid #c96b4b; padding:12px 16px; border-radius:8px; margin:18px 0; font-size:15px; }
+    .hashtags { color:var(--accent); font-weight:600; margin-top:20px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">2026-12-18 每日 AI 图文预览</div>
+    <div class="tabs">
+      <button id="tab-wechat" class="active" onclick="switchTab('wechat')">微信公众号版</button>
+      <button id="tab-xhs" onclick="switchTab('xhs')">小红书笔记版</button>
+      <button id="copy-btn" class="copy-btn" onclick="copyCurrent()">复制当前正文</button>
+    </div>
+  </div>
+  <main class="container">
+    <article id="panel-wechat" class="article active">
+      <span class="tag">微信公众号 · 2026-12-18</span>
+      <h1>12月18日推特AI圈都在刷什么：Mistral 5开源杀价、Lovable直接生成原生手机App、Google推全双工语音、九成团队喊“AI老失忆”</h1>
+      <figure><img src="images/cover_wechat.jpg" alt="2026年12月18日 AI 每日观察封面" /><figcaption>微信公众号封面图（16:9）</figcaption></figure>
+      <p>今天（12 月 18 日）刷了一圈过去 24 小时海外 AI 圈的更新，主旋律非常清晰：<strong>模型卷完通用能力，正在全面向“低门槛落地”冲刺——欧洲开源反击、零代码直出原生手机 App、边看边听边说的实时语音，以及企业真正落地时躲不开的“记忆与数据”短板。</strong></p>
+      <h2>1. Mistral 联手英伟达发布 Mistral 5 Nano 与 Flash：单卡可跑，正面硬刚开源第一梯队</h2>
+      <p>法国明星模型公司 <strong>Mistral AI</strong> 刚放出了与英伟达合作打造的 <strong>Mistral 5 Nano</strong> 和 <strong>Mistral 5 Flash</strong> 两款开源权重模型，权重直接上线 Hugging Face。在金融知识与复杂电子表格处理上表现尤为突出，开源阵营直接对标 Kimi-K3.1、紧追 GPT 6.1-Sol。</p>
+      <ul>
+        <li><strong>Mistral 5 Nano</strong>：单张 <strong>Nvidia H100</strong> 即可运行，API 定价仅 <strong>输入 $0.105 / 输出 $0.30 每百万 tokens</strong>；</li>
+        <li><strong>Mistral 5 Flash</strong>：需约 8 张 H100（或 4 张 H200 / 2 张 B200/B300），API 定价 <strong>输入 $0.21 / 输出 $0.60 每百万 tokens</strong>。</li>
+      </ul>
+      <figure><img src="images/mistral5_pricing.png" alt="Mistral 5 定价与算力对比" /><figcaption>Mistral 5 Nano 与 Flash 定价及私有化部署门槛对比</figcaption></figure>
+      <h2>2. Lovable 支持直接“Vibe Code”原生 iOS 和 Android App，年底前首个免费</h2>
+      <p><strong>Lovable</strong> 昨天正式宣布支持<strong>用自然语言直接构建并发布原生 iOS 和 Android App</strong>（基于 <strong>Expo + React Native</strong> 一套代码双端输出）。用户既可以从零生成，也可以把现有网页一键扩出手机版，共享同一后端与登录。</p>
+      <div class="callout">Lovable 将签名证书、商店截图、隐私声明、测试账号及审核反馈修复打包进同一流程。<strong>2026 年 12 月 31 日前</strong>，每个账号首次创建手机 App 免费（最高送 20 credits），但上架仍需自有苹果开发者账号（$99/年）或 Google Play 账号（一次性 $25）。</div>
+      <h2>3. Google 上线全双工语音模型 Gemini Live Duplex 1：边看、边听、边说同时进行</h2>
+      <p>距离上一个音频模型仅隔 14 天，Google 推出升级版 <strong>Gemini Live 1</strong> 及旗下首个全双工模型 <strong>Gemini Live Duplex 1</strong>：将实时视频、用户声音与模型自身语音织入同一连续流，实现边看、边听、边说同时进行。</p>
+      <p>第三方 OrcaRouter 实测显示，Duplex 1 在 Speech Agent Arena 盲测拿到 <strong>1,112 分 Elo</strong>（Live 1 为 <strong>1,028 分</strong>），首音延迟约 <strong>0.58 秒</strong>；但单位成本高出约 2.3 倍——每小时输入音频 <strong>$8.12</strong>（Live 1 为 <strong>$3.59</strong>）。同日，Meta 开放 <strong>Muse Realtime Voice API</strong>，Anthropic 的 <strong>Claude 语音模式</strong>也支持直接触发任务与起草邮件。</p>
+      <figure><img src="images/gemini_duplex_compare.png" alt="Google Gemini Live Duplex 1 实测对比" /><figcaption>Google Gemini Live Duplex 1 与 Live 1 盲测得分及成本对比</figcaption></figure>
+      <h2>4. MinIO 调研 500 名 AI 负责人：90% 喊“Agent 记忆极重要”，78% 还在帮失忆 AI 补上下文</h2>
+      <p>存储公司 <strong>MinIO</strong> 最新调研了 500 名美国 AI 与基础设施负责人、业务主管和开发者：<strong>76%</strong> 认为数据质量比选模型更重要，<strong>91%</strong> 认为专有数据决定 2027 年成败，但仅 <strong>42%</strong> 的数据与存储基建是为 AI 负载设计的；<strong>90%</strong> 把持久化 Agent 记忆列为非常或极其重要，高达 <strong>78%</strong> 至少偶尔得手动帮“失忆”AI 重建上下文。</p>
+      <figure><img src="images/minio_agent_memory.png" alt="MinIO 调研 500 名 AI 负责人" /><figcaption>MinIO 调研 500 名 AI 与基础设施负责人核心结论</figcaption></figure>
+      <p>企业级 AI 吸金同样凶猛：财务自动化平台 <strong>Ramp</strong> 刚宣布融资 <strong>30 亿美元</strong>，估值短短两个月从 <strong>600 亿美元</strong>跃升至 <strong>780 亿美元</strong>（预计 2026 年底年化营收突破 25 亿美元且保持正向现金流，已服务 10 万家企业客户）。</p>
+      <h2>写在最后</h2>
+      <p>模型和开发工具的门槛都在肉眼可见地消失，接下来真正拉开差距的，恐怕就是 MinIO 调研里那 90% 的人都在焦虑的事——<strong>谁能把自己的专有数据和 Agent 长期记忆真正沉淀下来。</strong></p>
+      <p>如果让你用 Lovable 在年底前免费做一个自己的原生手机 App，你最想做什么小工具？评论区聊聊你的脑洞。</p>
+    </article>
+    <article id="panel-xhs" class="article">
+      <span class="tag">小红书笔记 · 2026-12-18</span>
+      <h1>12.18 AI圈太卷了！Lovable直出原生App、Mistral 5开源杀价🔥</h1>
+      <figure class="cover-xhs"><img src="images/cover_xhs.jpg" alt="12月18日 AI 每日速递封面" /><figcaption>小红书首图封面（3:4）</figcaption></figure>
+      <p>今天海外AI圈全是能立刻上手的新家伙！<br />4条最新干货，1分钟刷完👇</p>
+      <h2>1️⃣ Mistral 5 Nano & Flash 开源权重发布⚡</h2>
+      <ul>
+        <li>法国 Mistral 联手英伟达推出的新开源权重上线 Hugging Face，金融和复杂表格能力亮眼</li>
+        <li><strong>Nano 5</strong>：单张 <strong>H100</strong> 就能跑！API 仅 <strong>输入 $0.105 / 输出 $0.30</strong>（每百万 tokens）</li>
+        <li><strong>Flash 5</strong>：需约 8 张 H100，API <strong>输入 $0.21 / 输出 $0.60</strong>，直接对标开源第一梯队</li>
+      </ul>
+      <figure><img src="images/mistral5_pricing.png" alt="Mistral 5 定价与算力门槛对比" /><figcaption>配图 1：Mistral 5 定价与算力门槛对比</figcaption></figure>
+      <h2>2️⃣ Lovable 支持一句话生成原生 iOS / Android App📱</h2>
+      <ul>
+        <li>基于 Expo + React Native，支持从零生成或把现有网页一键扩出手机版</li>
+        <li>签名证书、商店截图、隐私声明、审核打回修改全打包进流程</li>
+        <li>🎁 <strong>12月31日前首个手机 App 免费</strong>（最高送 20 credits，上架仍需自备开发者账号）</li>
+      </ul>
+      <h2>3️⃣ 实时语音大战打响：Google 发布全双工 Gemini Live Duplex 1🎙️</h2>
+      <ul>
+        <li><strong>Google Gemini Live Duplex 1</strong>：首个能<strong>边看、边听、边说同时进行</strong>的全双工模型，盲测 Elo 拿到 <strong>1,112</strong>（比 Live 1 高 84 分），延迟约 0.58 秒，成本高约 <strong>2.3 倍</strong>（$8.12/小时 vs $3.59/小时）</li>
+        <li>同日 <strong>Meta 开放 Muse Realtime Voice API</strong>，<strong>Claude 语音模式</strong>也支持直接触发任务和写邮件</li>
+      </ul>
+      <figure><img src="images/gemini_duplex_compare.png" alt="Google Gemini Live Duplex 1 实测对比" /><figcaption>配图 2：Google Gemini Live Duplex 1 实测对比</figcaption></figure>
+      <h2>4️⃣ 调研 500 名 AI 负责人：90% 愁“Agent 记忆”，78% 帮失忆 AI 补上下文🧠</h2>
+      <ul>
+        <li><strong>91%</strong> 认为专有数据决定 2027 成败，<strong>76%</strong> 认为数据质量比选模型更重要，但仅 <strong>42%</strong> 做好了 AI 存储基建</li>
+        <li><strong>90%</strong> 认为持久化 Agent 记忆极其重要，<strong>78%</strong> 还得经常帮失忆 AI 重建上下文</li>
+        <li>同日 AI 财务独角兽 <strong>Ramp</strong> 融资 <strong>30 亿美元</strong>，估值两个月从 600 亿飙到 <strong>780 亿美元</strong>！</li>
+      </ul>
+      <figure><img src="images/minio_agent_memory.png" alt="MinIO 500名AI负责人调研结果" /><figcaption>配图 3：MinIO 500 名 AI 负责人调研结果</figcaption></figure>
+      <p>💬 <strong>今日互动</strong>：年底前 Lovable 免费送首个原生 App 生成额度，你最想给自己做一个什么手机小工具？评论区说说👇</p>
+      <p class="hashtags">#AI资讯 #Mistral #Lovable #VibeCoding #Google #AIAgent #每日AI速递</p>
+    </article>
+  </main>
+  <script>
+    let current = 'wechat';
+    function switchTab(name) {
+      current = name;
+      document.getElementById('tab-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('tab-xhs').classList.toggle('active', name === 'xhs');
+      document.getElementById('panel-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('panel-xhs').classList.toggle('active', name === 'xhs');
+    }
+    async function copyCurrent() {
+      const text = document.getElementById('panel-' + current).innerText.trim();
+      await navigator.clipboard.writeText(text);
+      const btn = document.getElementById('copy-btn');
+      btn.textContent = '已复制 ✓';
+      setTimeout(() => { btn.textContent = '复制当前正文'; }, 1600);
+    }
+  </script>
+</body>
+</html>

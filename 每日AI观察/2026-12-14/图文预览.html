@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-12-14 每日 AI 图文预览</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --ink: #1f2430;
+      --muted: #626b7c;
+      --accent: #1b4d6e;
+      --accent-soft: #e9f2f7;
+      --border: #e5e1d8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.8;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(246, 244, 239, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--accent);
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    button.copy-btn {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: transparent;
+    }
+    button.copy-btn:hover { filter: brightness(0.96); }
+    .container {
+      max-width: 760px;
+      margin: 28px auto 64px;
+      padding: 0 18px;
+    }
+    .article {
+      display: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 34px;
+      box-shadow: 0 8px 30px rgba(24, 34, 52, 0.05);
+    }
+    .article.active { display: block; }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 26px;
+      line-height: 1.4;
+      margin: 0 0 18px;
+      letter-spacing: -0.01em;
+    }
+    h2 {
+      font-size: 19px;
+      margin: 30px 0 12px;
+      padding-left: 12px;
+      border-left: 4px solid var(--accent);
+      line-height: 1.45;
+    }
+    p {
+      margin: 0 0 16px;
+      font-size: 16px;
+    }
+    ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    figure {
+      margin: 24px 0;
+      text-align: center;
+    }
+    figure img {
+      max-width: 100%;
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+    figure.vertical img {
+      max-width: 420px;
+    }
+    figcaption {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .callout {
+      background: #faf7f0;
+      border-left: 3px solid #c96b4b;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 18px 0;
+      font-size: 15px;
+    }
+    .hashtags {
+      color: var(--accent);
+      font-weight: 600;
+      margin-top: 20px;
+    }
+    @media (max-width: 600px) {
+      .article { padding: 24px 18px; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">2026-12-14 每日 AI 图文预览</div>
+    <div class="tabs">
+      <button id="tab-wechat" class="active" onclick="switchTab('wechat')">微信公众号版</button>
+      <button id="tab-xhs" onclick="switchTab('xhs')">小红书笔记版</button>
+      <button class="copy-btn" onclick="copyCurrent()">复制当前正文</button>
+    </div>
+  </div>
+
+  <main class="container">
+    <article id="panel-wechat" class="article active">
+      <span class="tag">微信公众号 · 2026-12-14</span>
+      <h1>12月14日推特AI圈都在刷什么：300个恶意包专盯编程Agent、英伟达让代码直接瘦身一半、49万用户喊话“慢一点”</h1>
+
+      <figure>
+        <img src="images/cover_wechat.jpg" alt="2026年12月14日 AI 每日观察封面" />
+        <figcaption>2026年12月14日 AI 每日观察封面</figcaption>
+      </figure>
+
+      <p>刷了一圈过去 24 小时海外 AI 圈和科技媒体的讨论，今天的风向很统一：<strong>大家聊的不再只是“模型跑分又涨了几个点”，而是 AI 真正接管工作流之后，那些躲不开的硬核变化和真实隐患。</strong></p>
+      <p>今天挑了 4 条含金量最高、也最值得一线产品和开发者留意的动态，一次看完。</p>
+
+      <h2>1. 黑客开始专门“钓鱼” AI 编程 Agent 了</h2>
+      <p>如果你平时习惯把需求丢给编程 Agent，让它自己 <code>npm install</code> 或 <code>pip install</code> 装依赖、跑测试，最近最好盯紧一点。</p>
+      <p>安全机构 Air Security 刚披露了一场名为 <strong>AI Hulud</strong> 的持续供应链攻击。攻击者往 npm 和 PyPI 两大开源仓库里塞进了 <strong>300 多个拼写仿冒的恶意包</strong>，而且目标非常明确——不是骗人类手抖打错字，而是专门守株待兔，等着自动生成代码并顺手安装依赖的 AI 编程 Agent 踩坑。</p>
+      <p>更麻烦的是，这场攻击现在还没停，每天都有新变体冒出来。过去我们防的是人写错包名，现在当 Agent 拥有了终端执行权限，一次幻觉、一个差了单字母的包名，就可能把恶意代码直接拉进本地环境。</p>
+
+      <figure>
+        <img src="images/agent_security.jpg" alt="AI 编程 Agent 面对真假难辨的开源依赖包" />
+        <figcaption>AI 编程 Agent 面对真假难辨的开源依赖包</figcaption>
+      </figure>
+
+      <div class="callout">给日常用 Cursor、Claude Code 这类工具的朋友一个小建议：<strong>别给 Agent 开“全自动无确认安装依赖”</strong>，涉及装包和执行外部脚本的步骤，还是留一道人工点确认的闸门更踏实。</div>
+
+      <h2>2. 英伟达新思路：老代码别改了，让 Agent 从零重写直接瘦身一半</h2>
+      <p>传统软件工程里，面对一座年久失修的“屎山代码”，大家默认只能一点点做增量重构，生怕动了哪一行把线上搞崩。</p>
+      <p><strong>Nvidia Research</strong> 刚公布的 <strong>Nanolize</strong> 项目，直接反着来：与其让 AI 在臃肿的旧代码上缝缝补补，不如让 AI Agent <strong>直接读取业务需求，从零把整个代码库重写一遍</strong>。</p>
+      <p>实测结果很干脆——用这种“按需求重写”策略重构出来的代码库，平均体积直接缩水了 <strong>45% 到 59%</strong>。</p>
+
+      <figure>
+        <img src="images/code_rebuild.jpg" alt="旧代码库经由 AI Agent 按需求重写后体量大幅精简" />
+        <figcaption>旧代码库经由 AI Agent 按需求重写后体量大幅精简</figcaption>
+      </figure>
+
+      <p>这个思路其实很戳痛点。很多老项目之所以越维护越重，是因为历史上叠了太多兼容性补丁、废弃逻辑和过度封装。以前没人敢推倒重来，是因为人力重写成本太高；当 Agent 把“从需求到可运行代码”的生成成本压下来之后，“重写替代重构”很可能会从极客实验变成工程团队的常规选项。</p>
+
+      <h2>3. Anthropic 问了 49 万用户：大家最怕的不是不够强，而是离不开</h2>
+      <p>Anthropic 刚晒出一份样本量相当惊人的调研：覆盖全球 180 个国家、<strong>490,074 名</strong> Claude 和 Claude Code 用户。</p>
+      <p>其中有个数字特别有意思——在问卷根本没主动引导的前提下，有 <strong>215,038 名用户自己提到了“过度依赖 AI”</strong>，整体有 <strong>62%</strong> 的受访者对此表达了担忧。而当被问到接下来最希望看到什么进展时，<strong>32%</strong> 的人把票投给了“更安全的开发”，排在“更好的可用性与接入”（27%）之前。</p>
+      <p>换句话说，重度用 AI 干活的人，反而最先感受到那种微妙的危机感：写代码、写方案、做判断越来越顺手的同时，自己独立思考和兜底的能力是不是也在悄悄退化？</p>
+
+      <h2>4. G20 迈阿密峰会场边：三大 AI 巨头 CEO 齐聚直面网络攻击危机</h2>
+      <p>把视角拉到更宏观的层面，12 月 13 日在佛罗里达迈阿密举行的 G20 峰会场边，OpenAI CEO Sam Altman、Anthropic CEO Dario Amodei 和 Alphabet CEO Sundar Pichai 密集会见了多国政要。</p>
+      <p>触发这次高层对话的导火索非常现实：澳大利亚近期遭遇了一波高度自动化的网络攻击。当地最大超市 Woolworths 系统停摆近一周，销售额损失约 <strong>1.8 亿澳元（约 1.17 亿美元）</strong>；澳大利亚邮政也传出约 <strong>500 万条</strong>客户与员工数据泄露。澳大利亚总理 Anthony Albanese 在会面后直接喊话，呼吁加强政府安全机构与 AI 公司的合作，并强调“人类必须始终掌握这项技术的控制权”。</p>
+
+      <figure>
+        <img src="images/human_ai_balance.jpg" alt="人与 AI 的协作边界与全球安全监督" />
+        <figcaption>人与 AI 的协作边界与全球安全监督</figcaption>
+      </figure>
+
+      <h2>写在最后</h2>
+      <p>把今天的 4 条消息串在一起看，脉络其实很清晰：英伟达在证明 AI 已经强到可以推倒重来一整套代码库，而另一边，恶意包投毒、49 万用户的焦虑、以及 G20 场边的安全谈判，都在提醒同一件事——<strong>2026 年年底的 AI 竞赛，下半场拼的已经不只是谁跑得更快，而是谁能把刹车和护栏先装稳。</strong></p>
+      <p>你平时让 AI 编程或写东西时，有没有觉得自己越来越离不开它？评论区聊聊你的真实体感。</p>
+    </article>
+
+    <article id="panel-xhs" class="article">
+      <span class="tag">小红书笔记 · 2026-12-14</span>
+      <h1>刷屏了！12.14推特AI大事件：黑客专钓AI、代码瘦身一半🔥</h1>
+
+      <figure class="vertical">
+        <img src="images/cover_xhs.jpg" alt="12月14日 AI 每日速递封面" />
+        <figcaption>小红书首图（3:4 竖版封面）</figcaption>
+      </figure>
+
+      <p>今天刷了一圈海外AI圈，全是干货没有水货！<br />不再是枯燥的刷榜，每一条都跟我们平时用AI干活直接挂钩👇</p>
+
+      <h2>1️⃣ 黑客开始专门“钓鱼”AI编程助手了⚠️</h2>
+      <ul>
+        <li>安全机构 Air Security 刚曝光了一个叫 <strong>AI Hulud</strong> 的攻击行动，往 npm 和 PyPI 塞了 <strong>300+ 个拼写仿冒的恶意包</strong>。</li>
+        <li>专门瞄准会自动装依赖的 AI 编程 Agent，而且每天还在出新变体。</li>
+      </ul>
+      <div class="callout">💡 <strong>避坑提醒</strong>：用 Cursor / Claude Code 千万别开“全自动无确认装包”，终端执行前一定看一眼包名！</div>
+      <figure>
+        <img src="images/agent_security.jpg" alt="AI 编程 Agent 供应链安全预警" />
+        <figcaption>配图 2：AI 编程 Agent 供应链安全预警</figcaption>
+      </figure>
+
+      <h2>2️⃣ 英伟达新思路：老代码别改了，直接重写瘦身 59%✨</h2>
+      <ul>
+        <li>Nvidia Research 推出 <strong>Nanolize</strong>，不再让 AI 在老代码上一点点打补丁。</li>
+        <li>直接让 AI Agent 按需求<strong>从零重写整个代码库</strong>，实测代码体积平均直接砍掉 <strong>45%–59%</strong>！</li>
+      </ul>
+      <p>以后面对“屎山代码”，推倒重来可能真比硬改划算了。</p>
+      <figure>
+        <img src="images/code_rebuild.jpg" alt="旧代码库从零重写直接瘦身一半" />
+        <figcaption>配图 3：旧代码库从零重写直接瘦身一半</figcaption>
+      </figure>
+
+      <h2>3️⃣ Anthropic 调研 49 万用户：62% 怕过度依赖AI🤯</h2>
+      <ul>
+        <li>覆盖全球 180 国、<strong>490,074 名</strong> Claude 用户，超 <strong>21.5 万人</strong>没被问到就主动提起“怕过度依赖AI”。</li>
+        <li><strong>62%</strong> 表示担忧；期待“更安全开发”（32%）的人，超过了期待“更好用/更易接入”（27%）的人。</li>
+      </ul>
+
+      <h2>4️⃣ G20 场边：三大AI巨头CEO齐聚谈安全🌍</h2>
+      <p>12月13日迈阿密 G20 峰会场边，Sam Altman、Dario Amodei、Sundar Pichai 密集会见各国政要。起因是澳大利亚刚遭遇一波高度自动化网络攻击，最大超市 Woolworths 停摆近一周损失约 <strong>1.8亿澳元</strong>，澳洲邮政约 <strong>500万条</strong>数据外泄，各国呼吁必须守住“人类控制权”。</p>
+      <figure>
+        <img src="images/human_ai_balance.jpg" alt="人与 AI 的协作平衡与安全护栏" />
+        <figcaption>配图 4：人与 AI 的协作平衡与安全护栏</figcaption>
+      </figure>
+
+      <p>💬 <strong>今日互动</strong>：你现在写代码/写文案，离开AI还能丝滑干活吗？评论区说说你的真实状态👇</p>
+      <p class="hashtags">#AI资讯 #人工智能 #大模型 #AIAgent #AI编程 #科技前沿 #每日AI速递</p>
+    </article>
+  </main>
+
+  <script>
+    let current = 'wechat';
+    function switchTab(name) {
+      current = name;
+      document.getElementById('tab-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('tab-xhs').classList.toggle('active', name === 'xhs');
+      document.getElementById('panel-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('panel-xhs').classList.toggle('active', name === 'xhs');
+    }
+    async function copyCurrent() {
+      const panel = document.getElementById('panel-' + current);
+      const text = panel.innerText.trim();
+      try {
+        await navigator.clipboard.writeText(text);
+        const btn = document.querySelector('.copy-btn');
+        const old = btn.textContent;
+        btn.textContent = '已复制 ✓';
+        setTimeout(() => btn.textContent = old, 1600);
+      } catch (e) {
+        alert('复制失败，请手动选中正文复制。');
+      }
+    }
+  </script>
+</body>
+</html>

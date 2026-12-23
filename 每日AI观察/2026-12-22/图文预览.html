@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 AI 图文预览 · 2026-12-22</title>
+<style>
+  :root {
+    --bg: #FAF7F2;
+    --card: #FFFFFF;
+    --navy: #1A2B4C;
+    --teal: #0D7377;
+    --coral: #E05A47;
+    --text: #2C3643;
+    --muted: #64748B;
+    --border: #E6E0D6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+    line-height: 1.75;
+  }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(250, 247, 242, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--navy);
+  }
+  .tabs {
+    display: flex;
+    gap: 8px;
+  }
+  .tab-btn {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--navy);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .tab-btn.active {
+    background: var(--navy);
+    color: #fff;
+    border-color: var(--navy);
+  }
+  .copy-btn {
+    border: none;
+    background: var(--teal);
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .copy-btn:hover { opacity: 0.92; }
+  .wrap {
+    max-width: 820px;
+    margin: 28px auto 64px;
+    padding: 0 20px;
+  }
+  .panel {
+    display: none;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 36px 40px;
+    box-shadow: 0 6px 24px rgba(26, 43, 76, 0.04);
+  }
+  .panel.active { display: block; }
+  .panel.xhs { max-width: 560px; margin: 0 auto; padding: 28px 30px; }
+  h1 {
+    font-size: 25px;
+    line-height: 1.35;
+    color: var(--navy);
+    margin: 0 0 18px;
+  }
+  .xhs h1 { font-size: 21px; }
+  h2 {
+    font-size: 19px;
+    color: var(--navy);
+    margin: 30px 0 12px;
+    padding-left: 12px;
+    border-left: 4px solid var(--coral);
+  }
+  h3 {
+    font-size: 16.5px;
+    color: var(--navy);
+    margin: 22px 0 8px;
+  }
+  p { margin: 0 0 14px; font-size: 15.5px; }
+  ul { padding-left: 20px; margin: 0 0 16px; }
+  li { margin-bottom: 8px; font-size: 15px; }
+  figure {
+    margin: 22px 0;
+    padding: 0;
+  }
+  figure img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    display: block;
+  }
+  figcaption {
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+    margin-top: 8px;
+  }
+  .sources {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .sources a { color: var(--teal); text-decoration: none; }
+  .sources a:hover { text-decoration: underline; }
+  .tags {
+    margin-top: 16px;
+    color: var(--teal);
+    font-weight: 600;
+    font-size: 14.5px;
+  }
+  @media (max-width: 640px) {
+    .panel { padding: 22px 18px; }
+  }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">每日 AI 图文预览 · 2026-12-22</div>
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab('wechat', this)">微信公众号版</button>
+      <button class="tab-btn" onclick="switchTab('xhs', this)">小红书笔记版</button>
+    </div>
+    <button class="copy-btn" onclick="copyCurrent()">一键复制正文</button>
+  </div>
+
+  <div class="wrap">
+    <article id="panel-wechat" class="panel active">
+      <h1>2026年末AI魔幻一夜：OpenAI把王牌藏进亿元闭门圈，Anthropic给自己踩刹车，6人团队两个月融了7300万</h1>
+      <p>过去这 24 小时，推特（X）上的 AI 圈像坐了一趟过山车。</p>
+      <p>前一天大家还在围观 OpenAI 内部实验模型「私自写诗办婚礼」，结果不到一天，两家头号实验室就亮出了截然不同的底牌：Anthropic 照常把更强、更便宜的 Claude 5.6 推到所有开发者面前，顺手给自己套上「14 天限速器」；OpenAI 则反其道而行之，把最炸裂的未发布模型 GPT-Ada 装进了只对大金主开放的「Voyager」闭门计划里。</p>
+      <p>与此同时，太平洋两岸的商业和职场也出现了肉眼可见的撕裂：韩国一家只有 6 个员工的 AI Agent 创业公司，靠两个月暴涨 25 倍的用户数据一口气融了 7300 万美元；而《纽约时报》今天汇集多份经济学实证报告，给出了一个让应届生和初级程序员后背发凉的数字——<strong>29%</strong>。</p>
+
+      <h2>一、Anthropic 一手放王炸、一手踩刹车：Claude 5.6 加量不加价，内部强推「14 天限速」</h2>
+      <p>当地时间 12 月 21 日，Anthropic 正式发布 <strong>Claude Opus 5.6</strong> 和 <strong>Claude Sonnet 5.6</strong>，定价跟上一代 5.5 持平，而且 <strong>Sonnet 5.6 直接成了 Claude 免费账号的默认模型</strong>。</p>
+      <ul>
+        <li>在 <strong>Artificial Analysis Intelligence Index v5.1</strong> 上，Opus 5.6 开启 Max effort 拿到 <strong>65 分</strong>登顶；High effort 拿到 <strong>61 分</strong>追平 GPT-6.3 Astra 最高分，单任务成本只花对方约<strong>三分之一</strong>。</li>
+        <li>在 Agent 编程测试 <strong>FrontierCode 2.0 Main</strong> 中，Opus 5.6 达 <strong>57.6%</strong>，Sonnet 5.6 达 <strong>52.1%</strong>；在成本效率对比里，Sonnet 5.6 从 5.5 的 15% 跃升至 <strong>47%</strong>（Low effort 仍达 42%）。</li>
+        <li>科研与视觉工程方面，<strong>Terminal-Bench-Science 0.1</strong> 达 <strong>79.3%</strong>（前代 75.1%），带工具的 <strong>BenchCAD 2.1</strong> 达 <strong>91.4%</strong>；电路板兼电机设计实战中，Opus 5.6 五次里<strong>三次全检通过</strong>（Opus 5.5 零次）。</li>
+      </ul>
+      <figure>
+        <img src="images/chart_01_claude_56_speedlimit.png" alt="Anthropic Claude 5.6 核心指标与 AI 自我改进限速试点">
+        <figcaption>图 1：Claude 5.6 核心基准与 Anthropic「14 天自我改进限速」试点数据</figcaption>
+      </figure>
+      <p>同一天，Anthropic 还披露了内部「Model 8」训练完成后的 <strong>14 天冷却期试点</strong>：禁止将该模型用于加速下一代模型能力研发（不延误安全测试），靠员工自律与 AI Agent 自动监控，将受限研发使用占比从 <strong>12% 骤降至 0.3%（降幅 98%）</strong>，并同步更新了 Claude 宪法。</p>
+
+      <h2>二、OpenAI 把 GPT-Ada 锁进「亿元闭门圈」，AI 在芯片物理设计上正面赢了商业 EDA</h2>
+      <p>12 月 21 日，OpenAI 宣布启动 <strong>Voyager</strong> 早期访问计划，面向极少数企业与科研机构开放未发布前沿模型 <strong>GPT-Ada</strong>（公众与 ChatGPT 订阅用户不可用），AMD、Epic Games、Shopify、Higgsfield、Diode Computers 已参与内测。</p>
+      <ul>
+        <li><strong>从零写 CPU 启动 Linux</strong>：仅凭文字规格设计 RISC-V 核心并写出实现代码，仿真中直接启动 Linux；通过验收的 CPU 设计平均吞吐量达参考核心的 <strong>5 倍</strong>（GPT-6.3 Astra 为 2.1 倍）。</li>
+        <li><strong>GPU 核优化省七成账单</strong>：GPT-Ada Agent 让 GPT-6.3 Astra 在 Codex 中的吞吐量提升超 <strong>30%</strong>，其 GPU 代码可将 <strong>1 亿美元</strong>硬件账单压低至 <strong>2800 万美元</strong>（经 SemiAnalysis 复核）。</li>
+        <li><strong>天级工程交付</strong>：1 名工程师带 Agent <strong>2 天</strong>造出 JavaScript 引擎；团队 <strong>2 周</strong>内做出两款可玩 3D 游戏原型（含 Unreal Engine 开发的 <em>Bite Size Town</em> 与电影 <em>CRITTERZ</em> 可玩世界）。</li>
+      </ul>
+      <figure>
+        <img src="images/chart_02_openai_voyager_ada.png" alt="OpenAI Voyager（GPT-Ada）实测数据与 GPT-6.3 Astra 芯片 EDA 突破">
+        <figcaption>图 2：OpenAI Voyager（GPT-Ada）实测战绩与 GPT-6.3 Astra 芯片 EDA 突破</figcaption>
+      </figure>
+      <p>据 Axios 披露，前沿实验室向大客户兜售未发布模型闭门权限的报价高达<strong>九位数（亿美元级）</strong>，引发企业担忧普惠公开发布时代正在收窄。同日公开的论文（arXiv:2612.35488）更显示，公开版 <strong>GPT-6.3-Astra</strong> 仅靠 PPA 与验证反馈，用 C++ 为 <strong>7 款 RISC-V 芯片</strong>（45nm 与 7nm）写出的物理布局布线工具，在<strong>全部 5 项 PPA 指标上击败商业 EDA 且零 DRC 违规</strong>。</p>
+
+      <h2>三、6 人团队、2 个月月活暴涨 25 倍：韩国 AI Agent「Pickle」融了 7300 万美元</h2>
+      <p>韩国消费级 AI Agent 初创公司 <strong>Pickle</strong> 宣布完成 <strong>7300 万美元 A 轮融资</strong>（位列美国企业软件 A 轮前 3%），由 Altos Ventures 领投，红杉中国（HongShan）、DSC Investment、Bass Ventures 等跟投，老股东 Y Combinator 和 NFX 加注。</p>
+      <p>今年 10 月上线 Beta 后不到两个月，Pickle 在韩国的月活跃用户（MAU）暴涨 <strong>25 倍以上、突破 100 万</strong>，而公司全职员工只有 <strong>6 人</strong>。其 Agent 可跨网站和 App 代办打电话、订餐厅、挂号预约与网购，但眼下也正面对 Meta Muse、Naver Bird、Kakao 免费竞争以及主流平台封禁外部 Agent 的双重阻力。</p>
+
+      <h2>四、《纽约时报》拼齐就业实证拼图：没有大规模裁员，但初级技术岗招聘少了 29%</h2>
+      <p>《纽约时报》12 月 22 日汇集 MIT×微软、美国人口普查局、克利夫兰联储、Burning Glass 与斯坦福数字经济实验室等五项最新研究指出：AI 暂未引发额外裁员潮，也没有削减高级工程师招聘，但正在明显收缩初级岗位的新增需求。</p>
+      <ul>
+        <li><strong>MIT × 微软</strong>：采用 AI 编程工具的企业，技术岗招聘量平均削减 <strong>29%</strong>，高度集中在纯编码密集型初级岗；复合型岗位抗冲击更强。</li>
+        <li><strong>薪酬与人口普查</strong>：高 AI 暴露专业应届生求职更难、起薪承压；<strong>22–25 岁</strong>高暴露岗位相对就业下降 <strong>16%</strong>。</li>
+        <li><strong>JD 能力转向</strong>：近三年初级计算类岗位 JD 中，「解决问题、沟通与协作」提及率上升 <strong>18%</strong>，具体工具与平台名称提及率下降 <strong>11%</strong>。</li>
+      </ul>
+      <figure>
+        <img src="images/chart_03_pickle_and_hiring.png" alt="Pickle 6人团队爆发数据 vs 纽约时报初级技术岗招聘降温实证">
+        <figcaption>图 3：Pickle 极小团队杠杆爆发 vs 欧美初级技术岗招聘实证降温</figcaption>
+      </figure>
+
+      <p>当顶级模型加速迈向芯片设计与亿元级闭门合作、6 人小团队就能服务百万月活，留给普通开发者和产品人的解法也越来越清晰——少拼「会用某个工具的熟练度」，多拼「定义问题、拆解业务、把 AI 产出变成真实交付」的系统能力。</p>
+
+      <div class="sources">
+        <strong>参考信源：</strong><br>
+        1. <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank">Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a><br>
+        2. <a href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank">Anthropic: Piloting a speed limit on AI self-improvement</a><br>
+        3. <a href="https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596" target="_blank">OpenAI: Introducing OpenAI Voyager and GPT-Ada</a><br>
+        4. <a href="https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios" target="_blank">The Next Web: OpenAI opens its unreleased GPT-Ada model via Voyager</a><br>
+        5. <a href="https://arxiv.org/html/2612.35488" target="_blank">arXiv:2612.35488 — LLM Agents Can Beat Commercial EDA Tool from Scratch</a><br>
+        6. <a href="https://dealroom.co/news/184024-ai-agent-pickle-raises-73m-series-a-to-scale-in-south-korea/" target="_blank">Dealroom: AI agent Pickle raises $73M Series A</a><br>
+        7. <a href="https://explainx.ai/blog/nyt-ai-entry-level-hiring-evidence-census-cleveland-fed-mit-microsoft-29-percent-december-2026" target="_blank">ExplainX / NYT: AI and Entry-Level Hiring (29% Fewer Tech Hires)</a>
+      </div>
+    </article>
+
+    <article id="panel-xhs" class="panel xhs">
+      <h1>一夜变天🔥OpenAI闭门卖天价模型，6人小团队融了5亿！</h1>
+      <p>姐妹们兄弟们，今天（12.22）刷完推特 AI 圈真的有种「时代换挡」的实感🤯<br>过去 24 小时，4 条大新闻直接把 2026 年底的行业底牌全掀开了，挑重点 1 分钟看完👇</p>
+
+      <h3>1️⃣ Anthropic 放大招：Claude 5.6 加量不加价，还给自己装「限速器」</h3>
+      <ul>
+        <li><strong>Opus 5.6 & Sonnet 5.6</strong> 发布，价格不变，<strong>Sonnet 5.6 直接变免费版默认模型</strong>！</li>
+        <li>Intelligence Index v5.1 拿 <strong>65 分</strong>登顶；High 档 61 分追平 GPT-6.3 Astra，单任务成本只花约 <strong>1/3</strong>。</li>
+        <li>设计「能当电机用的电路板」，Opus 5.6 五次里 <strong>3 次全过</strong>（前代 5.5 一次没过）。</li>
+        <li>同日公布内部 <strong>14 天限速试点</strong>，禁止用刚训好的新模型加速研发下一代 AI，受限研发使用量直降 <strong>98%</strong>（12% → 0.3%）。</li>
+      </ul>
+      <figure>
+        <img src="images/chart_01_claude_56_speedlimit.png" alt="Claude 5.6 与限速试点">
+      </figure>
+
+      <h3>2️⃣ OpenAI 藏王牌：GPT-Ada 只给大金主，AI 芯片设计击败商业 EDA</h3>
+      <ul>
+        <li>OpenAI 推出 <strong>Voyager</strong> 闭门计划，首发未公开模型 <strong>GPT-Ada</strong>，仅 AMD、Epic Games、Shopify 等少数伙伴内测。</li>
+        <li>凭文字规格从零写 RISC-V CPU 核心并启动 Linux，吞吐量达参考核心 <strong>5 倍</strong>；优化 GPU 代码把 <strong>1 亿美元</strong>硬件账单压到最低 <strong>2800 万美元</strong>。</li>
+        <li>1 个工程师 + Agent <strong>2 天</strong>造出 JS 引擎，2 周做出两款 3D 可玩游戏。</li>
+        <li>arXiv 新论文同日实测：公开版 <strong>GPT-6.3 Astra</strong> 给 7 款 RISC-V 芯片写布局布线工具，<strong>5 项 PPA 全胜商业 EDA 且 0 DRC 违规</strong>！</li>
+      </ul>
+      <figure>
+        <img src="images/chart_02_openai_voyager_ada.png" alt="OpenAI Voyager 与芯片突破">
+      </figure>
+
+      <h3>3️⃣ 6 个人融了 7300 万美元！韩国 AI Agent「Pickle」火出圈</h3>
+      <ul>
+        <li>做消费级跑腿 Agent（打电话、订餐厅、挂号、网购）的 <strong>Pickle</strong> 拿下 <strong>7300 万美元（约 5 亿人民币）A 轮</strong>，Altos 领投，红杉中国、YC、NFX 跟投。</li>
+        <li>10 月 Beta 后不到两个月，韩国月活暴涨 <strong>25 倍+、破 100 万</strong>——全公司仅 <strong>6 名员工</strong>！</li>
+        <li>但也面临 Meta、Naver、Kakao 免费围剿和平台封禁外部 Agent 的挑战。</li>
+      </ul>
+
+      <h3>4️⃣ 《纽约时报》实证扎心：初级技术岗招聘已经少了 29%</h3>
+      <ul>
+        <li>MIT×微软：采用 AI 编程工具的企业，技术岗招聘平均缩水 <strong>29%</strong>（集中在纯写代码初级岗）。</li>
+        <li>22–25 岁高暴露岗位相对就业下滑 <strong>16%</strong>；近三年初级岗 JD 里「解决问题、沟通协作」涨了 <strong>18%</strong>，具体工具名降了 <strong>11%</strong>。</li>
+        <li>没有额外大规模裁员，高级岗也没跌，复合型岗位依然抗打。</li>
+      </ul>
+      <figure>
+        <img src="images/chart_03_pickle_and_hiring.png" alt="Pickle 与招聘数据">
+      </figure>
+
+      <p>💡 <strong>今日一句大实话</strong>：<br>一边是 6 个人干出百万月活，一边是纯执行初级岗缩水 29%。2027 年拼的真不是「会不会背工具命令」，而是「能不能用 AI 独立端到端解决问题」。</p>
+      <p>👇 评论区聊聊：你觉得明年最强 AI 会变成大公司专属的「奢侈品」吗？你现在工作里最离不开的 AI 工具是哪个？</p>
+      <div class="tags">#AI资讯 #大模型 #Claude #OpenAI #AIAgent #科技新闻 #人工智能 #职场趋势 #独立开发 #每日AI早报</div>
+    </article>
+  </div>
+
+<script>
+let currentTab = 'wechat';
+function switchTab(tab, btn) {
+  currentTab = tab;
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('panel-wechat').classList.toggle('active', tab === 'wechat');
+  document.getElementById('panel-xhs').classList.toggle('active', tab === 'xhs');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+function copyCurrent() {
+  const el = document.getElementById(currentTab === 'wechat' ? 'panel-wechat' : 'panel-xhs');
+  const text = el.innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    const btn = document.querySelector('.copy-btn');
+    const old = btn.textContent;
+    btn.textContent = '已复制 ✓';
+    setTimeout(() => btn.textContent = old, 1600);
+  });
+}
+</script>
+</body>
+</html>

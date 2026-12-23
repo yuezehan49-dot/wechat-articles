@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-12-19 每日 AI 图文预览</title>
+  <style>
+    :root { --bg:#f6f4ef; --card:#fff; --ink:#1f2430; --muted:#626b7c; --accent:#1b4d6e; --accent-soft:#e9f2f7; --border:#e5e1d8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--ink); line-height:1.82; }
+    .topbar { position:sticky; top:0; z-index:10; background:rgba(246,244,239,0.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .brand { font-weight:700; font-size:16px; color:var(--accent); }
+    .tabs { display:flex; gap:8px; }
+    button { border:1px solid var(--border); background:var(--card); color:var(--ink); padding:8px 16px; border-radius:999px; font-size:14px; font-weight:600; cursor:pointer; transition:all .15s ease; }
+    button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    button.copy-btn { background:var(--accent-soft); color:var(--accent); border-color:transparent; }
+    .container { max-width:760px; margin:28px auto 64px; padding:0 18px; }
+    .article { display:none; background:var(--card); border:1px solid var(--border); border-radius:18px; padding:36px 34px; box-shadow:0 8px 30px rgba(24,34,52,0.05); }
+    .article.active { display:block; }
+    .tag { display:inline-block; font-size:12px; font-weight:600; color:var(--accent); background:var(--accent-soft); padding:3px 10px; border-radius:999px; margin-bottom:12px; }
+    h1 { font-size:26px; line-height:1.4; margin:0 0 18px; }
+    h2 { font-size:19px; margin:30px 0 12px; padding-left:12px; border-left:4px solid var(--accent); line-height:1.45; }
+    p { margin:0 0 16px; font-size:16px; }
+    ul { margin:0 0 16px; padding-left:20px; }
+    li { margin-bottom:8px; }
+    figure { margin:24px 0; text-align:center; }
+    figure img { max-width:100%; border-radius:12px; display:block; margin:0 auto; box-shadow:0 4px 16px rgba(0,0,0,0.06); }
+    figcaption { font-size:13px; color:var(--muted); margin-top:8px; }
+    .callout { background:#faf7f0; border-left:3px solid #d96b43; padding:12px 16px; border-radius:8px; margin:18px 0; font-size:15px; }
+    .hashtags { color:var(--accent); font-weight:600; margin-top:20px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">2026-12-19 每日 AI 图文预览</div>
+    <div class="tabs">
+      <button id="tab-wechat" class="active" onclick="switchTab('wechat')">微信公众号版</button>
+      <button id="tab-xhs" onclick="switchTab('xhs')">小红书笔记版</button>
+      <button id="copy-btn" class="copy-btn" onclick="copyCurrent()">复制当前正文</button>
+    </div>
+  </div>
+  <main class="container">
+    <article id="panel-wechat" class="article active">
+      <span class="tag">微信公众号 · 2026-12-19</span>
+      <h1>12月19日推特AI圈炸锅：OpenAI一边掀全双工视频价格战、一边28小时让AI写完芯片内核；Anthropic罕见踩刹车</h1>
+      <p>过去 24 小时（12 月 18–19 日），海外 AI 圈上演了一出极具戏剧性的“冰与火之歌”：<strong>一边是 OpenAI 与 Meta 疯狂踩油门——实时全双工视频开打价格战、30B 开源小钢炮反超万亿模型、AI 仅靠读文档 28 小时写出接近硬件理论极限的芯片内核；另一边，Anthropic 却在同日罕见主动踩刹车，宣布下一代 Opus 将封锁大模型预训练与底层内核研究。</strong></p>
+
+      <h2>1. OpenAI 发布 GPT-Live-1.2：原生全双工实时视频上线，直接价格狙击 Google</h2>
+      <p>Google 前脚刚发完支持“边看边听边说”的全双工模型 Gemini Live Duplex 1，OpenAI 昨天（12 月 18 日）立刻端出 <strong>GPT-Live-1.2</strong> 正面硬刚。新版本把全双工架构扩展到<strong>实时视频与手机屏幕共享</strong>（iOS / Android），Plus/Pro/Business/Enterprise 用户默认生效，Free/Go 用户升级为纯语音版 <strong>GPT-Live-1.2 Quip</strong>。</p>
+      <p>API 定价同样激进：按秒计费，<strong>纯语音 $0.05/分钟、音视频 $0.07/分钟、待机 $0.02/分钟</strong>，明显低于 Google Gemini Live Duplex 1（$0.09 / $0.105）。API 同时新增 10 种音色（含普通话等，总计 40 种）及控制抢答积极度的 <code>speech_eagerness</code> 参数。</p>
+      <figure><img src="images/gpt_live_pricing.png" alt="GPT-Live-1.2 vs Gemini Live Duplex 1 定价对比" /><figcaption>实时全双工 API 会话单价与典型月度账单对比</figcaption></figure>
+
+      <h2>2. Meta 开源 30B“小钢炮”Muse Glimmer 1.5：Apache 2.0 免费商用，反杀多款万亿参数模型</h2>
+      <p><strong>Meta Superintelligence Labs</strong> 开源了 30B 稠密模型 <strong>Muse Glimmer 1.5</strong>（Apache 2.0 协议）及本地推理引擎 <code>muse-inference</code>，专攻本地编程与多步 Agent，原生支持图像与视频输入。</p>
+      <ul>
+        <li>第三方 <strong>Artificial Analysis v5.1</strong> 实测拿下 <strong>31 分</strong>，成为 <strong>40B 以下开源第一</strong>（领先 Qwen4 35B A3B 的 24 分）；</li>
+        <li>以 30B 参数反超 1.02T 的 <strong>MiMo-V2.6-Pro（27 分）</strong> 与 1.05T 的 <strong>Mistral Large 4（24 分）</strong>；</li>
+        <li>INT4 量化约占 <strong>22.1 GiB</strong> 显存、NVFP4 约 <strong>21.8 GiB</strong>，RTX 50 系或 Apple M5+ 即可离线运行。</li>
+      </ul>
+      <figure><img src="images/muse_glimmer_bench.png" alt="Meta Muse Glimmer 1.5 第三方实测" /><figcaption>Meta Muse Glimmer 1.5（30B）越级对比多款万亿参数开源模型</figcaption></figure>
+
+      <h2>3. OpenAI 联手 Etched：AI 仅读说明书 28 小时，写出 97% 理论算力峰值的芯片内核</h2>
+      <p>OpenAI 公布与 AI 芯片初创公司 <strong>Etched</strong> 的合作实测：仅将 Etched 的编程模型与架构文档喂给模型，AI 在 <strong>28 小时内</strong>写出数值精准的 Kimi-K3 Gated MLA 内核（余弦相似度 &gt; 0.999），实测跑出理论算力峰值的 <strong>97%</strong>；30 小时内将 Kimi-K3-2.8T 单芯片 Prefill 吞吐量提升 <strong>14.2%</strong>，并将 <strong>DeepSeek-V3.1</strong> 在并发 1 / 16 / 256 下的解码速度分别提升 <strong>27%、49% 和 116%</strong>。</p>
+      <figure><img src="images/openai_etched_speedup.png" alt="OpenAI × Etched 提速实测" /><figcaption>OpenAI 模型仅读硬件文档自动优化 Etched 芯片内核实测提速</figcaption></figure>
+
+      <h2>4. Anthropic 罕见“踩刹车”：下一代 Opus 封锁大模型预训练与内核研究</h2>
+      <div class="callout">Anthropic 宣布下一代 <strong>Opus</strong> 将主动拦截大模型预训练、分词器、架构、优化器、Scaling 以及大部分强化学习与底层 Kernel 研发请求，触发时自动回退至 <strong>Claude Opus 5.5</strong>（普通编程及非 LLM 机器学习不受影响）；同时将下一次大规模预训练推迟至少 <strong>6 周</strong>，并测试新模型 <strong>14 天冷静期</strong>，防范递归自我改进失控。</div>
+
+      <h2>写在最后</h2>
+      <p>一边是实时交互更便宜、30B 小模型越级打怪、AI 一夜写完异构芯片底层内核；另一边是头部实验室第一次真刀真枪对“AI 研发 AI”按下减速键。如果让你选，你更想先在本地电脑折腾 Meta 开源的 30B 小钢炮，还是试试 ChatGPT 刚上线的实时全双工视频？评论区聊聊。</p>
+    </article>
+
+    <article id="panel-xhs" class="article">
+      <span class="tag">小红书笔记 · 2026-12-19</span>
+      <h1>12.19 AI圈大分裂！OpenAI狂飙写芯片内核，Anthropic罕见踩刹车🔥</h1>
+      <p>今天海外AI圈太刺激了，一边油门踩到底，一边主动拉手刹！<br />4条过去24小时最硬核的新动态，1分钟刷完👇</p>
+
+      <h2>1️⃣ OpenAI 发布 GPT-Live-1.2：全双工实时视频打响价格战📹</h2>
+      <ul>
+        <li>支持<strong>边听、边说、边看实时视频和手机屏幕共享</strong>（Plus 及以上默认可用，Free/Go 升级纯语音版 Quip）</li>
+        <li>API 价格直接狙击对手：纯语音 <strong>$0.05/分钟</strong>、音视频 <strong>$0.07/分钟</strong>（对比 Gemini Live Duplex 1 的 $0.09 / $0.105 便宜一大截）</li>
+      </ul>
+      <figure><img src="images/gpt_live_pricing.png" alt="GPT-Live-1.2 定价对比" /><figcaption>配图 1：实时全双工 API 价格对比</figcaption></figure>
+
+      <h2>2️⃣ Meta 开源 30B 小钢炮 Muse Glimmer 1.5：反杀万亿参数模型⚡</h2>
+      <ul>
+        <li><strong>Apache 2.0 免费商用</strong> + 开源本地推理引擎 <code>muse-inference</code></li>
+        <li>Artificial Analysis v5.1 实测 <strong>31 分</strong>，40B 以下开源第一，反超万亿级 MiMo-V2.6-Pro（27分）和 Mistral Large 4（24分）</li>
+        <li>量化后约 <strong>22 GiB 显存</strong>，RTX 50 系或 Apple M5+ 都能离线跑！</li>
+      </ul>
+      <figure><img src="images/muse_glimmer_bench.png" alt="Muse Glimmer 1.5 实测" /><figcaption>配图 2：30B 小钢炮越级实测对比</figcaption></figure>
+
+      <h2>3️⃣ OpenAI × Etched：AI 仅读文档 28 小时写出 97% 峰值芯片内核🧠</h2>
+      <ul>
+        <li>仅靠喂硬件文档，AI <strong>28 小时</strong>写出 Kimi-K3 注意力内核，跑出理论算力峰值 <strong>97%</strong></li>
+        <li>将 <strong>DeepSeek-V3.1</strong> 在并发 1 / 16 / 256 下的解码速度分别拉高 <strong>+27%、+49%、+116%</strong></li>
+      </ul>
+      <figure><img src="images/openai_etched_speedup.png" alt="OpenAI × Etched 提速实测" /><figcaption>配图 3：AI 自动优化芯片内核实测提速</figcaption></figure>
+
+      <h2>4️⃣ Anthropic 罕见踩刹车：下一代 Opus 封锁 LLM 预训练与内核研究🛑</h2>
+      <ul>
+        <li>下一代 Opus 将拦截大模型预训练、架构、优化器与底层 Kernel 研发请求（触发时自动回退到 Claude Opus 5.5，普通写代码不受影响）</li>
+        <li>同步推迟下次大规模预训练至少 <strong>6 周</strong>，测试新模型 <strong>14 天冷静期</strong>，防 AI 递归自我改进失控</li>
+      </ul>
+
+      <p>💬 <strong>今日互动</strong>：30B 就能本地跑的 Meta 开源小钢炮 vs 实时全双工视频版 ChatGPT，今天你最想先上手哪个？评论区说说👇</p>
+      <p class="hashtags">#AI资讯 #OpenAI #Meta #Anthropic #开源大模型 #AIAgent #每日AI速递</p>
+    </article>
+  </main>
+  <script>
+    let current = 'wechat';
+    function switchTab(name) {
+      current = name;
+      document.getElementById('tab-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('tab-xhs').classList.toggle('active', name === 'xhs');
+      document.getElementById('panel-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('panel-xhs').classList.toggle('active', name === 'xhs');
+    }
+    async function copyCurrent() {
+      const text = document.getElementById('panel-' + current).innerText.trim();
+      await navigator.clipboard.writeText(text);
+      const btn = document.getElementById('copy-btn');
+      btn.textContent = '已复制 ✓';
+      setTimeout(() => { btn.textContent = '复制当前正文'; }, 1600);
+    }
+  </script>
+</body>
+</html>

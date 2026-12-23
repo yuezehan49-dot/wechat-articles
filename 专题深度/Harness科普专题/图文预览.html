@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harness 通俗科普 · 公众号与小红书图文预览</title>
+  <style>
+    :root { --bg:#f6f4ef; --card:#fff; --ink:#1f2430; --muted:#626b7c; --accent:#1b4d6e; --accent-soft:#e9f2f7; --border:#e5e1d8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--ink); line-height:1.82; }
+    .topbar { position:sticky; top:0; z-index:10; background:rgba(246,244,239,0.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .brand { font-weight:700; font-size:16px; color:var(--accent); }
+    .tabs { display:flex; gap:8px; }
+    button { border:1px solid var(--border); background:var(--card); color:var(--ink); padding:8px 16px; border-radius:999px; font-size:14px; font-weight:600; cursor:pointer; transition:all .15s ease; }
+    button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    button.copy-btn { background:var(--accent-soft); color:var(--accent); border-color:transparent; }
+    .container { max-width:760px; margin:28px auto 64px; padding:0 18px; }
+    .article { display:none; background:var(--card); border:1px solid var(--border); border-radius:18px; padding:36px 34px; box-shadow:0 8px 30px rgba(24,34,52,0.05); }
+    .article.active { display:block; }
+    .tag { display:inline-block; font-size:12px; font-weight:600; color:var(--accent); background:var(--accent-soft); padding:3px 10px; border-radius:999px; margin-bottom:12px; }
+    h1 { font-size:26px; line-height:1.4; margin:0 0 18px; }
+    h2 { font-size:19px; margin:30px 0 12px; padding-left:12px; border-left:4px solid var(--accent); line-height:1.45; }
+    h3 { font-size:17px; margin:22px 0 8px; color:var(--accent); }
+    p { margin:0 0 16px; font-size:16px; }
+    ul, ol { margin:0 0 16px; padding-left:22px; }
+    li { margin-bottom:8px; }
+    figure { margin:24px 0; text-align:center; }
+    figure img { max-width:100%; border-radius:12px; display:block; margin:0 auto; box-shadow:0 4px 16px rgba(0,0,0,0.06); }
+    figure.cover-xhs img { max-width:420px; }
+    figcaption { font-size:13px; color:var(--muted); margin-top:8px; }
+    .callout { background:#faf7f0; border-left:3px solid #d96b43; padding:14px 18px; border-radius:8px; margin:18px 0; font-size:16px; font-weight:600; color:#1b3a57; }
+    .hashtags { color:var(--accent); font-weight:600; margin-top:20px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">Harness 通俗科普 · 图文预览</div>
+    <div class="tabs">
+      <button id="tab-wechat" class="active" onclick="switchTab('wechat')">微信公众号版</button>
+      <button id="tab-xhs" onclick="switchTab('xhs')">小红书笔记版</button>
+      <button id="copy-btn" class="copy-btn" onclick="copyCurrent()">复制当前正文</button>
+    </div>
+  </div>
+  <main class="container">
+    <article id="panel-wechat" class="article active">
+      <span class="tag">微信公众号 · 通俗科普专题</span>
+      <h1>最近 AI 圈刷屏的“Harness”到底是什么？用 3 个大白话比喻 + 4 个真实案例彻底讲透</h1>
+      <figure><img src="images/cover_wechat.jpg" alt="野马与缰绳封面" /><figcaption>微信公众号封面图（16:9）</figcaption></figure>
+      <p>如果你最近常刷 AI 圈，大概率已经不止一次看到一个新词：<strong>Harness</strong>（或者 <strong>Harness Engineering</strong>）。</p>
+      <p>前两年大家还在卷 Prompt（提示词），去年开始聊 Context（上下文），到了 2026 年，无论是 OpenAI、Anthropic 还是 LangChain 的工程师，嘴里蹦出来频率最高的词，变成了 <strong>Harness</strong>。今天不讲晦涩的架构术语，用 3 个生活里的比喻和 4 个真实案例，帮你 5 分钟彻底搞懂它。</p>
+
+      <h2>一、先说大白话：Harness 到底是什么？</h2>
+      <p>英文 <strong>Harness</strong> 的本意是<strong>马具、缰绳、挽具</strong>。今年 AI 圈流传最广的一条公式，只有三个词：</p>
+      <div class="callout">Agent（智能体） = Model（大模型） + Harness（缰绳 / 运行框架）</div>
+      <ol>
+        <li><strong>野马和马具</strong>：大模型就像一匹爆发力极强的野马，跑得比人快得多，但如果不套上马鞍、缰绳和马镫，撒手一放，它要么原地打转，要么直接冲进隔壁菜地。<strong>Harness 就是套在野马身上的整套马具</strong>——不是关住马的牢笼，而是把野马的力气引导到正轨上干活的装备。</li>
+        <li><strong>发动机和整辆车</strong>：大模型是一台 V12 发动机，光有发动机开不上路。<strong>Harness 就是方向盘、刹车、油箱、仪表盘和车身</strong>。让裸模型“帮我修个代码 Bug”，它只能嘴上给建议；装上 Harness 后，它才能真正打开文件夹、改代码、跑测试、发现报错再自己修回来。</li>
+        <li><strong>CPU 和操作系统</strong>：如果把大模型比作电脑的 <strong>CPU</strong>，对话窗口里的资料（Context）比作 <strong>内存（RAM）</strong>，那 <strong>Harness 就是操作系统（OS）</strong>。</li>
+      </ol>
+      <figure><img src="images/bare_vs_harness.jpg" alt="裸模型 vs 装上 Harness 的工作站" /><figcaption>左：孤立的裸模型与杂乱资料；右：装上 Harness 后接通终端、文件记忆、安全护栏与自动验收</figcaption></figure>
+      <p>所以，你平时用 ChatGPT 或 Claude 时的“联网搜索”、让编程助手帮你改文件跑命令，其实都不是大模型本体长出来的超能力，而是藏在模型外面的那层 <strong>Harness</strong> 在帮你调度工具、整理资料、检查结果。</p>
+
+      <h2>二、别再搞混了：Prompt、Context 和 Harness 有啥区别？</h2>
+      <p>它们不是谁取代谁，而是像盖楼一样一层叠一层：</p>
+      <ul>
+        <li><strong>Prompt 工程（提示词）</strong>：管的是<strong>“这一句话怎么问”</strong>，只管单次对话。</li>
+        <li><strong>Context 工程（上下文）</strong>：管的是<strong>“这一步给它看什么资料”</strong>，精简喂料，防止一次性塞几百页资料把模型看晕。</li>
+        <li><strong>Harness 工程（运行框架）</strong>：管的是<strong>“从接单到交付的全流程”</strong>，通常盯紧 4 件事：信息与记忆、工具与沙盒、权限审批与防死循环、自动验收。</li>
+      </ul>
+      <figure><img src="images/harness_analogy.png" alt="Prompt、Context 与 Harness 演进原理图" /><figcaption>一图看懂 Prompt、Context 与 Harness 的三层关系与四大核心职责</figcaption></figure>
+      <p>业内大师 Martin Fowler 把 Harness 里的控制手段总结成两个特别好记的词：<strong>Guides（前置指引）</strong> 和 <strong>Sensors（后置传感器）</strong>——动手前先立规矩，动手后再自动体检。</p>
+
+      <h2>三、4 个真实案例：为什么说“模型决定上限，Harness 决定能不能用”？</h2>
+      <h3>案例 1：LangChain — 模型一字未换，只改 Harness 从全球前 30 冲进前 5</h3>
+      <p>LangChain 团队在 <code>deepagents-cli</code> 上做过一次硬核实验：底层模型始终是同一个 <strong>gpt-5.2-codex</strong>，只优化 Harness 的系统提示词、工具配置、中间件检查钩子与推理力度分配。结果在 <strong>Terminal Bench 2.0</strong> 测试里，得分从 <strong>52.8 分飙升到 66.5 分</strong>，排名从 <strong>Top 30 跃升至全球 Top 5</strong>！而且全程开最高推理档位反而因超时只拿 53.9%，合理分配推理档位反而拿到 63.6%。</p>
+
+      <h3>案例 2：Vercel — 给 Harness 做减法，准确率拉满还快了 3.5 倍</h3>
+      <p>Vercel 在自家 Text-to-SQL 智能体 <strong>d0</strong> 上同样锁定 <strong>Claude Opus 4.5</strong>，把原本堆砌的一堆专用工具全砍掉，换成一个极简的“文件系统 + Bash 命令行”Harness。结果测试通过率直接从 <strong>80%（4/5）拉满到 100%（5/5）</strong>，运行速度还<strong>快了 3.5 倍</strong>。</p>
+      <figure><img src="images/harness_benchmarks.png" alt="模型不变只改 Harness 的真实数据对比" /><figcaption>公开实测数据：底层模型完全不变，仅优化 Harness 带来的巨大跃升</figcaption></figure>
+
+      <h3>案例 3：Claude Code — 顶级模型背后，藏着 51.2 万行 Harness 代码</h3>
+      <p>LangChain 博客提到一个很有意思的事实：哪怕手握顶级模型，Anthropic 旗下的明星产品 <strong>Claude Code</strong> 源码中也包含了高达 <strong>51.2 万行代码</strong>。这些代码写的不是大模型，全都是 Harness——怎么读代码库、压缩长对话、记项目规范、审批终端命令。</p>
+
+      <h3>案例 4：Stripe Minions — 靠 Harness 每周自动合并 1,000+ PR</h3>
+      <p>支付巨头 Stripe 内部的智能体系统 <strong>Stripe Minions</strong> 用的是标准大模型，但靠着把公司代码规范、测试流水线、权限校验全部编进 Harness，做到<strong>每周自动合并超过 1,000 个 Pull Request</strong>，在人工 Review 前几乎无需人工介入。</p>
+
+      <h2>四、写在最后</h2>
+      <p>2026 年的行业共识很明确：<strong>大模型本身正越来越像“水电煤”，真正决定 AI 是“好玩 Demo”还是“靠谱员工”的，是你围着模型搭的那套 Harness。</strong></p>
+      <p>你平时用 AI 干活时，最常遇到哪种“失控翻车”的瞬间？评论区聊聊，说不定加一条简单的 Harness 规则就能治好它。</p>
+    </article>
+
+    <article id="panel-xhs" class="article">
+      <span class="tag">小红书笔记 · 通俗科普</span>
+      <h1>总听人聊AI的“Harness”，到底是啥？3分钟大白话讲明白！💡</h1>
+      <figure class="cover-xhs"><img src="images/cover_xhs.jpg" alt="小红书首图封面" /><figcaption>小红书首图封面（3:4）</figcaption></figure>
+      <p>最近刷AI圈，是不是天天看到 <strong>Harness</strong> 这个词？<br />听着像啥高深黑科技，其实用大白话一翻译，你秒懂👇</p>
+
+      <h2>1️⃣ 一句话秒懂 + 3个神比喻🐴</h2>
+      <p>英文 <strong>Harness</strong> 原意是<strong>“马具/缰绳”</strong>。今年AI圈最火的公式就一句：<br /><strong>Agent（智能体） = Model（大模型） + Harness（缰绳/运行框架）</strong></p>
+      <ul>
+        <li><strong>野马 vs 马具</strong>：大模型是爆发力拉满的野马，没缰绳就会乱跑；Harness 就是马鞍+缰绳，帮它把力气使在正地方。</li>
+        <li><strong>发动机 vs 整辆车</strong>：模型是发动机，Harness 是方向盘、刹车和仪表盘。光靠裸模型只能嘴上教你修 Bug，装上 Harness 才能自己开文件、改代码、跑测试！</li>
+        <li><strong>CPU vs 操作系统</strong>：模型是 CPU，上下文是内存，Harness 就是操作系统 OS。</li>
+      </ul>
+      <figure><img src="images/bare_vs_harness.jpg" alt="裸模型 vs 装上 Harness 的区别" /><figcaption>配图 1：裸模型 vs 装上 Harness 的区别</figcaption></figure>
+
+      <h2>2️⃣ 别再和 Prompt、Context 搞混啦！🧩</h2>
+      <ul>
+        <li><strong>Prompt 工程</strong>：管“这一句话怎么问”</li>
+        <li><strong>Context 工程</strong>：管“这一步给它看啥资料”</li>
+        <li><strong>Harness 工程</strong>：管“从接活到交卷的全流程”——按需喂资料、跨轮记偏好、安全调工具、高风险动作弹窗审批、防死循环，做完还要自动跑测试验收！</li>
+      </ul>
+      <figure><img src="images/harness_analogy.png" alt="一图看懂 Prompt、Context 和 Harness" /><figcaption>配图 2：一图看懂三层关系与四大职责</figcaption></figure>
+
+      <h2>3️⃣ 4个真实案例，看完秒懂它有多狠🔥</h2>
+      <ul>
+        <li><strong>LangChain 实验</strong>：底层模型一字未换（同为 <code>gpt-5.2-codex</code>），只优化 Harness，测试分数从 <strong>52.8 飙到 66.5</strong>，排名直接从 <strong>全球前30 冲进前5</strong>！</li>
+        <li><strong>Vercel 做减法</strong>：底层同为 <code>Claude Opus 4.5</code>，把一堆花哨工具砍成极简“文件系统+命令行”Harness，准确率从 <strong>80% 拉满到 100%</strong>，速度还<strong>快了 3.5 倍</strong>！</li>
+        <li><strong>Claude Code</strong>：你以为模型强就不需要框架？它背后藏着 <strong>51.2 万行</strong> Harness 代码，全在管读写、记忆和权限！</li>
+        <li><strong>Stripe Minions</strong>：用标准大模型配上严密 Harness，每周自动合并 <strong>1,000+ 代码 PR</strong>！</li>
+      </ul>
+      <figure><img src="images/harness_benchmarks.png" alt="模型不变只改 Harness 的真实数据对比" /><figcaption>配图 3：模型不变只改 Harness 的真实数据对比</figcaption></figure>
+
+      <div class="callout">💡 总结给普通人的一句话：大模型越来越像“水电煤”，真正决定 AI 只是“玩具”还是“靠谱打工人”的，就是外面这套 Harness。</div>
+      <p>💬 <strong>评论区聊聊</strong>：你平时用 AI 干活，最怕它出哪种翻车状况？</p>
+      <p class="hashtags">#AI科普 #Harness #AIAgent #大模型 #人工智能 #AI产品经理 #涨知识</p>
+    </article>
+  </main>
+  <script>
+    let current = 'wechat';
+    function switchTab(name) {
+      current = name;
+      document.getElementById('tab-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('tab-xhs').classList.toggle('active', name === 'xhs');
+      document.getElementById('panel-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('panel-xhs').classList.toggle('active', name === 'xhs');
+    }
+    async function copyCurrent() {
+      const text = document.getElementById('panel-' + current).innerText.trim();
+      await navigator.clipboard.writeText(text);
+      const btn = document.getElementById('copy-btn');
+      btn.textContent = '已复制 ✓';
+      setTimeout(() => { btn.textContent = '复制当前正文'; }, 1600);
+    }
+  </script>
+</body>
+</html>

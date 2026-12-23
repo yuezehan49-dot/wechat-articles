@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-12-20 每日 AI 图文预览</title>
+  <style>
+    :root { --bg:#f6f4ef; --card:#fff; --ink:#1f2430; --muted:#626b7c; --accent:#1b4d6e; --accent-soft:#e9f2f7; --border:#e5e1d8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--ink); line-height:1.82; }
+    .topbar { position:sticky; top:0; z-index:10; background:rgba(246,244,239,0.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .brand { font-weight:700; font-size:16px; color:var(--accent); }
+    .tabs { display:flex; gap:8px; }
+    button { border:1px solid var(--border); background:var(--card); color:var(--ink); padding:8px 16px; border-radius:999px; font-size:14px; font-weight:600; cursor:pointer; transition:all .15s ease; }
+    button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    button.copy-btn { background:var(--accent-soft); color:var(--accent); border-color:transparent; }
+    .container { max-width:760px; margin:28px auto 64px; padding:0 18px; }
+    .article { display:none; background:var(--card); border:1px solid var(--border); border-radius:18px; padding:36px 34px; box-shadow:0 8px 30px rgba(24,34,52,0.05); }
+    .article.active { display:block; }
+    .tag { display:inline-block; font-size:12px; font-weight:600; color:var(--accent); background:var(--accent-soft); padding:3px 10px; border-radius:999px; margin-bottom:12px; }
+    h1 { font-size:26px; line-height:1.4; margin:0 0 18px; }
+    h2 { font-size:19px; margin:30px 0 12px; padding-left:12px; border-left:4px solid var(--accent); line-height:1.45; }
+    p { margin:0 0 16px; font-size:16px; }
+    ul { margin:0 0 16px; padding-left:20px; }
+    li { margin-bottom:8px; }
+    figure { margin:24px 0; text-align:center; }
+    figure img { max-width:100%; border-radius:12px; display:block; margin:0 auto; box-shadow:0 4px 16px rgba(0,0,0,0.06); }
+    figcaption { font-size:13px; color:var(--muted); margin-top:8px; }
+    .callout { background:#faf7f0; border-left:3px solid #d96b43; padding:12px 16px; border-radius:8px; margin:18px 0; font-size:15px; }
+    .hashtags { color:var(--accent); font-weight:600; margin-top:20px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">2026-12-20 每日 AI 图文预览</div>
+    <div class="tabs">
+      <button id="tab-wechat" class="active" onclick="switchTab('wechat')">微信公众号版</button>
+      <button id="tab-xhs" onclick="switchTab('xhs')">小红书笔记版</button>
+      <button id="copy-btn" class="copy-btn" onclick="copyCurrent()">复制当前正文</button>
+    </div>
+  </div>
+  <main class="container">
+    <article id="panel-wechat" class="article active">
+      <span class="tag">微信公众号 · 2026-12-20</span>
+      <h1>12月20日推特AI圈都在吵什么：Gemini Helium以1/3成本打平Opus 5.5、Epoch AI横测131款模型“蒸馏指纹”、OpenAI自查研究员只看清51%的Agent决策</h1>
+      <p>周末（12 月 20 日）刷了一圈过去 24 小时海外 AI 圈的讨论，表面上大家都在晒新模型、晒开源，往深里看其实就围绕着三件事：<strong>性价比还在继续下探、各家模型到底谁“学”了谁的风格、以及当 Agent 跑得越来越快时，人类到底还管不管得住。</strong></p>
+
+      <h2>1. Google 全球上线 Gemini Helium：以约 1/3 任务成本打平 Claude Opus 5.5，长上下文暴涨</h2>
+      <p>Google 刚把新一代主力模型 <strong>Gemini Helium</strong> 推向全球（取代上一代 Gemini Hydrogen），标准 API 定价维持 <strong>输入 $1.50 / 输出 $7.50 每百万 tokens</strong>（1M 上下文，Flex/Batch 半价）。因为同等智力下输出 token 减少 40% 以上，实际账单大幅下降：</p>
+      <ul>
+        <li>第三方 <strong>Artificial Analysis Intelligence Index v5.1</strong>（xhigh）实测拿下 <strong>55 分</strong>，直接打平 <strong>Claude Opus 5.5</strong>，而每任务成本（<strong>$3.80</strong>）只有 Opus 5.5 的约 <strong>32%</strong>；</li>
+        <li>默认 high 档位即达 50 分，单任务成本从 Hydrogen 的 <strong>$3.61 降至 $2.28</strong>；</li>
+        <li><strong>GraphWalks（256k–1M）从 58.5% 飙升至 86.8%</strong>，<strong>Agents' Last Exam 从 67.3% 升至 74.3%</strong>。</li>
+      </ul>
+      <figure><img src="images/gemini_helium_bench.png" alt="Google Gemini Helium 实测对比" /><figcaption>Google Gemini Helium 核心跑分与单任务成本实测对比</figcaption></figure>
+
+      <h2>2. Epoch AI 横测 131 款 AI 模型“写作指纹”：谁最像谁，引发全网“蒸馏”大讨论</h2>
+      <p>独立研究机构 <strong>Epoch AI</strong> 横测了 <strong>131 款 AI 模型</strong>在法律论文、科普短文、创意小说与 Python 命令行应用四大任务上的风格指纹：OpenAI、Anthropic、Google DeepMind 以及<strong>字节跳动</strong>系模型都最像自家前代；跨厂方面，<strong>Kimi K3</strong> 与 <strong>GLM-5.3</strong> 写作指纹最像 <strong>Claude Fable 5</strong>，<strong>MiniMax M3.1 Flash</strong> 最像 <strong>GPT-5.6</strong>，<strong>Mistral Large 4</strong> 写作像早期 Kimi。</p>
+      <div class="callout">Epoch AI 作者明确强调：写作风格指纹相似并不能直接证明蒸馏或抄袭，模型规模与语料趋同也会造成相似性，报告应视为“线索地图”而非最终判决。</div>
+      <figure><img src="images/epoch_distillation_map.png" alt="Epoch AI 横测 131 款模型写作指纹" /><figcaption>Epoch AI 横测 131 款模型写作指纹核心观察</figcaption></figure>
+
+      <h2>3. 开源圈两连发：284B 递归模型 INTELLECT-4 开源，Hermes Agent 一口气合并 416 个 PR</h2>
+      <p><strong>Prime Intellect</strong> 开源了 <strong>INTELLECT-4</strong>（MIT 协议，284B MoE 仅激活 13B，1M 上下文，基于 DeepSeek-V4-Flash-Base 后训练的递归语言模型）；25.6 万 Star 开源个人 Agent <strong>Hermes Agent</strong> 同步发布 <strong>v1.0.8</strong>，一次性合并 <strong>416 个 PR</strong>，覆盖 CLI、桌面端、Microsoft Store、Docker 与 Hermes Cloud。</p>
+
+      <h2>4. OpenAI 自查“人类管不管得住 Agent”：连自家研究员也只看清 51% 的关键决策</h2>
+      <p><strong>OpenAI</strong> 公布针对自家研究员的监督实测：在研究员评定为“最重要”的 Agent 决策上，人类准确识别其行为的比例只有 <strong>51%</strong>（随机瞎猜为 <strong>33%</strong>）。同期 OpenAI 以 <strong>$32 万–$42.5 万美元年薪</strong>急招“失控对齐调查经理”；Linux 稳定版维护者 <strong>Greg Kroah-Hartman</strong> 也披露 2026 年内核安全修复量暴涨 <strong>500%</strong>（约 1/3 AI 漏洞报告为误报）。</p>
+      <figure><img src="images/agent_oversight_gap.png" alt="OpenAI 研究员监督实测与行业安全警报" /><figcaption>OpenAI 研究员监督 Agent 准确率实测与行业安全警报</figcaption></figure>
+
+      <h2>写在最后</h2>
+      <p>一边是旗舰推理成本继续下探、开源 Agent 狂飙迭代；另一边连造模型的人也承认，在最关键的 Agent 决策上，人类有一半时候没看清它到底干了啥。你平时把重要任务交给 AI Agent 自动跑时，会逐行盯过程，还是只验收最终结果？评论区聊聊。</p>
+    </article>
+
+    <article id="panel-xhs" class="article">
+      <span class="tag">小红书笔记 · 2026-12-20</span>
+      <h1>12.20 AI圈吵翻了！Gemini Helium砍掉2/3成本，Epoch AI测131款模型谁像谁🔥</h1>
+      <p>周末海外AI圈瓜和干货齐飞！<br />4条过去24小时最火动态，1分钟刷完👇</p>
+
+      <h2>1️⃣ Google 上线 Gemini Helium：1/3 成本打平 Claude Opus 5.5⚡</h2>
+      <ul>
+        <li>取代 Gemini Hydrogen，全球上线 App 和 API（$1.50/$7.50 每百万 tokens，1M 上下文）</li>
+        <li>Artificial Analysis v5.1（xhigh）拿 <strong>55 分</strong>打平 <strong>Claude Opus 5.5</strong>，但单任务成本（$3.80）仅为其约 <strong>32%</strong></li>
+        <li>长上下文 GraphWalks（256k-1M）从 <strong>58.5% 暴涨到 86.8%</strong></li>
+      </ul>
+      <figure><img src="images/gemini_helium_bench.png" alt="Gemini Helium 实测对比" /><figcaption>配图 1：Gemini Helium 跑分与单任务成本对比</figcaption></figure>
+
+      <h2>2️⃣ Epoch AI 横测 131 款模型“写作指纹”：引发全网蒸馏大讨论🔍</h2>
+      <ul>
+        <li>OpenAI、Anthropic、Google 以及<strong>字节跳动</strong>系模型都最像自家前代（字节被点名“只像自己”）</li>
+        <li>跨厂观察：<strong>Kimi K3 & GLM-5.3</strong> 写作特征最像 <strong>Claude Fable 5</strong>；<strong>MiniMax M3.1 Flash</strong> 最像 <strong>GPT-5.6</strong>；<strong>Mistral Large 4</strong> 写作像早期 Kimi</li>
+        <li>⚠️ 作者强调：风格相似 ≠ 实锤蒸馏或抄袭，仅作线索地图</li>
+      </ul>
+      <figure><img src="images/epoch_distillation_map.png" alt="Epoch AI 模型指纹图" /><figcaption>配图 2：Epoch AI 131 款模型写作指纹观察</figcaption></figure>
+
+      <h2>3️⃣ 开源两连发：284B 递归模型 + Hermes Agent 狂更 416 个 PR🛠️</h2>
+      <ul>
+        <li><strong>Prime Intellect</strong> 开源 <strong>INTELLECT-4</strong>（MIT 协议，284B MoE 仅激活 13B，1M 上下文）</li>
+        <li>25.6 万 Star 开源个人 Agent <strong>Hermes Agent</strong> 发布 <strong>v1.0.8</strong>，一口气合并 <strong>416 个 PR</strong>！</li>
+      </ul>
+
+      <h2>4️⃣ OpenAI 自查扎心结果：连自家研究员也只看清 51% 的 Agent 关键决策👀</h2>
+      <ul>
+        <li>研究员识别 Agent 最关键决策准确率仅 <strong>51%</strong>（随机瞎猜都有 33%）</li>
+        <li>OpenAI 开出 <strong>$32万–$42.5万美元年薪</strong>招“失控对齐调查经理”；Linux 2026 内核安全修复量暴涨 <strong>500%</strong></li>
+      </ul>
+      <figure><img src="images/agent_oversight_gap.png" alt="OpenAI 监督实测图" /><figcaption>配图 3：AI Agent 监督盲区与行业安全警报</figcaption></figure>
+
+      <p>💬 <strong>今日互动</strong>：把工作交给 AI Agent 自动跑时，你是会盯着每一步看，还是直接验收最终结果？评论区聊聊👇</p>
+      <p class="hashtags">#AI资讯 #Google #Gemini #EpochAI #OpenAI #AIAgent #开源大模型 #每日AI速递</p>
+    </article>
+  </main>
+  <script>
+    let current = 'wechat';
+    function switchTab(name) {
+      current = name;
+      document.getElementById('tab-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('tab-xhs').classList.toggle('active', name === 'xhs');
+      document.getElementById('panel-wechat').classList.toggle('active', name === 'wechat');
+      document.getElementById('panel-xhs').classList.toggle('active', name === 'xhs');
+    }
+    async function copyCurrent() {
+      const text = document.getElementById('panel-' + current).innerText.trim();
+      await navigator.clipboard.writeText(text);
+      const btn = document.getElementById('copy-btn');
+      btn.textContent = '已复制 ✓';
+      setTimeout(() => { btn.textContent = '复制当前正文'; }, 1600);
+    }
+  </script>
+</body>
+</html>
