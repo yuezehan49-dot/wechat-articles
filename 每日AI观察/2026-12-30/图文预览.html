@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026-12-30 每日 AI 图文预览（公众号 + 小红书）</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --ink: #14181f;
+    --muted: #64748b;
+    --accent: #2563eb;
+    --xhs: #ff2442;
+    --border: #e2e8f0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Noto Sans SC", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.75;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .brand { font-weight: 700; font-size: 16px; }
+  .tabs { display: flex; gap: 8px; }
+  .tab-btn {
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--ink);
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .15s ease;
+  }
+  .tab-btn.active-wechat { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .tab-btn.active-xhs { background: var(--xhs); color: #fff; border-color: var(--xhs); }
+  .copy-btn {
+    border: none;
+    background: #0f172a;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .copy-btn:hover { opacity: 0.9; }
+  main {
+    max-width: 780px;
+    margin: 28px auto 64px;
+    padding: 0 18px;
+  }
+  .panel {
+    display: none;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 36px 40px;
+    box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+  }
+  .panel.active { display: block; }
+  .xhs-panel { max-width: 520px; margin: 0 auto; padding: 28px 26px; }
+  h1 { font-size: 26px; line-height: 1.38; margin: 0 0 18px; }
+  .xhs-panel h1 { font-size: 21px; }
+  h2 {
+    font-size: 19px;
+    margin: 30px 0 12px;
+    padding-left: 12px;
+    border-left: 4px solid var(--accent);
+  }
+  .xhs-panel h3 {
+    font-size: 16px;
+    margin: 22px 0 8px;
+    color: #0f172a;
+  }
+  p { margin: 0 0 14px; font-size: 15.5px; color: #1f2937; }
+  ul { padding-left: 20px; margin: 0 0 16px; }
+  li { margin-bottom: 8px; font-size: 15px; }
+  figure { margin: 22px 0; text-align: center; }
+  figure img {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    display: block;
+  }
+  figcaption {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+  .meta {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 22px;
+    padding-bottom: 14px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .tags {
+    margin-top: 18px;
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .sources {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .sources a { color: var(--accent); text-decoration: none; }
+  .sources a:hover { text-decoration: underline; }
+  @media (max-width: 600px) {
+    .panel { padding: 22px 18px; }
+    h1 { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">2026-12-30 每日 AI 图文预览</div>
+  <div class="tabs">
+    <button id="btn-wechat" class="tab-btn active-wechat" onclick="switchTab('wechat')">微信公众号版</button>
+    <button id="btn-xhs" class="tab-btn" onclick="switchTab('xhs')">小红书笔记版</button>
+  </div>
+  <button class="copy-btn" onclick="copyActive()">一键复制当前正文</button>
+</header>
+
+<main>
+  <article id="panel-wechat" class="panel active">
+    <h1>Gemini 4 代码圣诞失窃、英伟达一年狂投 700 亿美元、摩尔线程亮出十万卡方案：2026 倒数第二天的 AI 圈大乱斗</h1>
+    <div class="meta">日期：2026 年 12 月 30 日 · 覆盖过去 24 小时 X（推特）与全球科技媒体高价值 AI 动态</div>
+
+    <p>离 2027 年只剩最后 48 小时，全球 AI 圈不但没有鸣金收兵，反而在过去 24 小时里把「安全攻防战」和「算力资本战」同时推向了高潮。</p>
+
+    <h2>一、Google 证实圣诞节遭入侵：Gemini 4 两款模型代码被盗</h2>
+    <p>12 月 30 日凌晨，美联社援引 Google 首席信息安全官 Chris Betz 的官方博客报道，黑客在 <strong>12 月 24 日至 25 日（平安夜及圣诞节）</strong>利用一名员工凭证漏洞潜入测试环境，窃取了已公开发布的 <strong>Gemini 4 Hydrogen</strong> 与 <strong>Gemini 4 Carbon</strong> 的模型代码副本。Google 安全团队已切断测试环境访问，并确认<strong>未发现尚未发布的 AI 模型遭访问的迹象</strong>，目前正配合执法部门追查。</p>
+
+    <h2>二、公安部刑侦局紧急预警：AI 辅助黑客攻破国内超 50 家非银支付机构结算账户</h2>
+    <p>中国公安部刑侦局 12 月 29 日发布紧急安全提醒，指出黑客正利用 AI 工具扫描企业漏洞、专挑夜间与节假日突袭银企直连自动转账系统，并发布 <strong>7 项</strong>风控措施。财新披露内地<strong>超 50 家</strong>非银支付机构结算账户遭攻破，单企损失数百万元；乌鲁木齐一企业在 <strong>17 小时</strong>内出现数百笔异常交易，国内至少有企业损失高达<strong>数千万元</strong>。</p>
+
+    <figure>
+      <img src="images/chart_01_gemini_breach_and_ai_cyberalert.png" alt="Gemini 4 圣诞代码失窃与国内AI金融网攻预警">
+      <figcaption>图 1：Google Gemini 4 圣诞入侵核查 vs 中国公安部 &amp; 财新披露的 AI 金融网攻规模</figcaption>
+    </figure>
+
+    <h2>三、英伟达 2026 投资账本曝光：一年狂投 139 笔、砸出超 700 亿美元</h2>
+    <p>TechCrunch 汇总 PitchBook 数据显示，英伟达 2026 年共参与 <strong>139 笔</strong>初创投资交易，直接超过 <strong>2025 年（67 笔）与 2024 年（54 笔）之和</strong>；CNBC 指出英伟达全年对外部署资金至少 <strong>700 亿美元</strong>，包括向 OpenAI 1,220 亿美元融资轮砸入 <strong>300 亿美元</strong>、以 <strong>129.3 亿美元</strong>收购 Hugging Face、向 Anthropic 承诺至多 <strong>100 亿美元</strong>，以及与 Groq 达成 <strong>200 亿美元</strong>授权协议。</p>
+
+    <figure>
+      <img src="images/chart_02_nvidia_139_deals_2026.png" alt="英伟达2026年139笔投资与标志性重仓账本">
+      <figcaption>图 2：英伟达 2024–2026 年度初创投资笔数与 2026 年标志性重仓项目</figcaption>
+    </figure>
+
+    <h2>四、抢跑美国新出口管制：摩尔线程发布 MTT S6000 训练芯片与十万卡集群方案</h2>
+    <p>就在美国新一轮出口管制生效前几天，摩尔线程在北京开发者大会发布 <strong>MTT S6000</strong>（官方称 AI 算力为上代 <strong>3 倍</strong>）、<strong>MTT T1000</strong> 推理芯片、集成 16 颗 S6000 + <strong>2.3TB</strong> 显存的 SGX6000H 整机，以及可互联 <strong>10 万张 GPU</strong> 的集群设计。京东确认正在测试 S6000；但 12 月 29 日公告也明确披露，新产品<strong>目前尚无销售收入、定价与交付日期</strong>。</p>
+
+    <figure>
+      <img src="images/chart_03_moore_threads_s6000_blueprint.png" alt="摩尔线程MTT S6000训练芯片与十万卡集群方案">
+      <figcaption>图 3：摩尔线程 MTT S6000 / T1000 与十万卡集群产品全景及商业化现实核查</figcaption>
+    </figure>
+
+    <div class="sources">
+      <strong>参考来源：</strong>
+      <a href="https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938" target="_blank">AP News</a> ·
+      <a href="https://www.straitstimes.com/asia/east-asia/china-urges-firms-to-tighten-cybersecurity-after-ai-assisted-thefts" target="_blank">The Straits Times</a> ·
+      <a href="https://sharjah24.ae/en/Articles/2026/12/29/Ma5" target="_blank">Sharjah24 / AFP</a> ·
+      <a href="https://aiweekly.co/alerts/nvidia-joined-139-startup-deals-in-2026-techcrunch-tally-finds" target="_blank">AI Weekly / TechCrunch</a> ·
+      <a href="https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/" target="_blank">Fortune</a> ·
+      <a href="https://superpowerdaily.com/posts/moore-threads-introduces-ai-chips-and-a-design-for-a-100-000-gpu-cluster" target="_blank">Superpower Daily</a>
+    </div>
+  </article>
+
+  <article id="panel-xhs" class="panel xhs-panel">
+    <h1>🚨2026倒数第2天全网炸锅！Gemini 4代码圣诞被盗，英伟达一年狂砸700亿美金！</h1>
+    <p>马上跨年了，AI圈却在过去24小时连爆4条核弹级消息🤯 30秒带你吃透今天全网最热的4件大事👇</p>
+
+    <h3>1️⃣ Google 证实圣诞遭入侵：Gemini 4 模型代码被盗！</h3>
+    <ul>
+      <li>黑客在 <strong>12月24–25日</strong> 利用员工凭证漏洞潜入测试环境，窃取了已公开发布的 <strong>Gemini 4 Hydrogen</strong> 和 <strong>Carbon</strong> 代码副本</li>
+      <li>已切断访问、未发现未发布模型泄露，正联合警方追查；Gemini 用户已破 <strong>10 亿</strong></li>
+    </ul>
+
+    <h3>2️⃣ 公安部紧急预警：AI黑客攻破国内超 50 家支付机构结算账户⚠️</h3>
+    <ul>
+      <li>公安部刑侦局发出 <strong>7 项</strong>企业风控措施；财新披露内地 <strong>50+ 家</strong>非银支付机构结算账户遭攻破</li>
+      <li>乌鲁木齐一企业 <strong>17 小时</strong>爆出数百笔异常交易，国内至少有企业损失高达<strong>数千万元</strong>，专挑夜间/周末盯紧银企直连！</li>
+    </ul>
+    <figure><img src="images/chart_01_gemini_breach_and_ai_cyberalert.png" alt="配图1"></figure>
+
+    <h3>3️⃣ 英伟达 2026 投资账本曝光：一年投 139 笔、狂砸超 700 亿美元💰</h3>
+    <ul>
+      <li>全年参与 <strong>139 笔</strong>初创交易，直接超过 <strong>2025（67笔）+ 2024（54笔）</strong>总和！</li>
+      <li>大手笔包括：投 <strong>OpenAI 300 亿美元</strong>、<strong>129.3 亿美元</strong>收购 <strong>Hugging Face</strong>、承诺投 Anthropic 最高 100 亿美元、200 亿美元 Groq 授权协议</li>
+    </ul>
+    <figure><img src="images/chart_02_nvidia_139_deals_2026.png" alt="配图2"></figure>
+
+    <h3>4️⃣ 抢跑新出口管制！摩尔线程发布 MTT S6000 与十万卡集群方案🔥</h3>
+    <ul>
+      <li>发布 <strong>MTT S6000</strong>（官方称 AI 算力 <strong>3× 上代</strong>）、<strong>MTT T1000</strong> 推理芯片与 <strong>10 万卡</strong>集群蓝图，京东已启动测试</li>
+      <li>冷静核查：公告显示<strong>目前尚无销售收入、定价与交期</strong>，明年关键看量产兑现！</li>
+    </ul>
+    <figure><img src="images/chart_03_moore_threads_s6000_blueprint.png" alt="配图3"></figure>
+
+    <p>💬 AI 攻防门槛越来越低，2027 年网络安全会成最大刚需吗？评论区聊聊👇</p>
+    <div class="tags">#AI资讯 #人工智能 #GoogleGemini #英伟达 #国产芯片 #摩尔线程 #网络安全 #科技前沿 #每日AI速递</div>
+  </article>
+</main>
+
+<script>
+  let currentTab = 'wechat';
+  function switchTab(tab) {
+    currentTab = tab;
+    document.getElementById('panel-wechat').classList.toggle('active', tab === 'wechat');
+    document.getElementById('panel-xhs').classList.toggle('active', tab === 'xhs');
+    document.getElementById('btn-wechat').className = 'tab-btn' + (tab === 'wechat' ? ' active-wechat' : '');
+    document.getElementById('btn-xhs').className = 'tab-btn' + (tab === 'xhs' ? ' active-xhs' : '');
+  }
+  function copyActive() {
+    const el = document.getElementById(currentTab === 'wechat' ? 'panel-wechat' : 'panel-xhs');
+    navigator.clipboard.writeText(el.innerText).then(() => {
+      const btn = document.querySelector('.copy-btn');
+      const old = btn.textContent;
+      btn.textContent = '已复制 ✓';
+      setTimeout(() => btn.textContent = old, 1800);
+    });
+  }
+</script>
+</body>
+</html>
