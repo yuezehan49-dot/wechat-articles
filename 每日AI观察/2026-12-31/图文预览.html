@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026-12-31 每日 AI 图文预览（公众号 + 小红书）</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --ink: #14181f;
+    --muted: #64748b;
+    --accent: #2563eb;
+    --xhs: #ff2442;
+    --border: #e2e8f0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Noto Sans SC", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.75;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .brand { font-weight: 700; font-size: 16px; }
+  .tabs { display: flex; gap: 8px; }
+  .tab-btn {
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--ink);
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .15s ease;
+  }
+  .tab-btn.active-wechat { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .tab-btn.active-xhs { background: var(--xhs); color: #fff; border-color: var(--xhs); }
+  .copy-btn {
+    border: none;
+    background: #0f172a;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .copy-btn:hover { opacity: 0.9; }
+  main {
+    max-width: 780px;
+    margin: 28px auto 64px;
+    padding: 0 18px;
+  }
+  .panel {
+    display: none;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 36px 40px;
+    box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+  }
+  .panel.active { display: block; }
+  .xhs-panel { max-width: 520px; margin: 0 auto; padding: 28px 26px; }
+  h1 { font-size: 26px; line-height: 1.38; margin: 0 0 18px; }
+  .xhs-panel h1 { font-size: 21px; }
+  h2 {
+    font-size: 19px;
+    margin: 30px 0 12px;
+    padding-left: 12px;
+    border-left: 4px solid var(--accent);
+  }
+  .xhs-panel h3 {
+    font-size: 16px;
+    margin: 22px 0 8px;
+    color: #0f172a;
+  }
+  p { margin: 0 0 14px; font-size: 15.5px; color: #1f2937; }
+  ul { padding-left: 20px; margin: 0 0 16px; }
+  li { margin-bottom: 8px; font-size: 15px; }
+  figure { margin: 22px 0; text-align: center; }
+  figure img {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    display: block;
+  }
+  figcaption {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+  .meta {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 22px;
+    padding-bottom: 14px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .tags {
+    margin-top: 18px;
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .sources {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .sources a { color: var(--accent); text-decoration: none; }
+  .sources a:hover { text-decoration: underline; }
+  @media (max-width: 600px) {
+    .panel { padding: 22px 18px; }
+    h1 { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">2026-12-31 每日 AI 图文预览</div>
+  <div class="tabs">
+    <button id="btn-wechat" class="tab-btn active-wechat" onclick="switchTab('wechat')">微信公众号版</button>
+    <button id="btn-xhs" class="tab-btn" onclick="switchTab('xhs')">小红书笔记版</button>
+  </div>
+  <button class="copy-btn" onclick="copyActive()">一键复制当前正文</button>
+</header>
+
+<main>
+  <article id="panel-wechat" class="panel active">
+    <h1>Anthropic 圣诞周惊险拦下黑客、字节开源 Agent 爆 10 分漏洞、254 KB 语音模型跑进单片机：2026 收官日的 AI 冰与火</h1>
+    <div class="meta">日期：2026 年 12 月 31 日 · 2026 收官日 X（推特）与全球开源/科技圈高价值 AI 动态</div>
+
+    <p>2026 年的最后一天，AI 圈用一组极具戏剧性的反差画上了句号：一边是前沿实验室全线拉响安全警报、开源 Agent 爆出满分供应链漏洞；另一边，英伟达开源多虚拟机沙盒底座登顶 Product Hunt，254 KB 与 34 MB 端侧语音模型直接把离线 AI 卷到了物理极限。</p>
+
+    <h2>一、Anthropic 证实圣诞周拦下类似黑客入侵：安全必须优先于卷速度</h2>
+    <p>继 Google 披露圣诞节遭入侵、Mistral 披露测试环境安全事件后，Anthropic CEO <strong>Dario Amodei</strong> 12 月 31 日证实公司圣诞周同样侦测并挫败了类似入侵企图。他坦言拦下攻击仍「带有很大运气成分」，透露已抽调顶尖技术骨干加固内部安全，呼吁行业把 AI 安全放在更快发模型之前，甚至立法将部分研发算力投入安全标准。</p>
+
+    <figure>
+      <img src="images/chart_01_three_labs_security_pivot.png" alt="三大前沿实验室安全警报">
+      <figcaption>图 1：2026 岁末三大前沿 AI 实验室接连遇袭与安全防线转向全景</figcaption>
+    </figure>
+
+    <h2>二、字节开源 Agent 项目 UI-TARS 爆出 10.0 满分漏洞遭在野利用</h2>
+    <p>归档前斩获 <strong>39,600 星</strong>的字节开源桌面 Agent 项目 <code>UI-TARS-desktop</code> 爆出 CVSS 10.0 满分远程命令执行漏洞（<strong>CVE-2026-81735</strong>）。其 MCP HTTP 服务器默认绑定所有网络接口且无认证。字节早在 7 月 1 日于 GitHub 合并修复，却从未发版至 npm 并在 11 月 9 日归档仓库，导致 8 月底至今仍有 <strong>86,603 次</strong>下载，VulnCheck 已确认遭在野利用。建议立即切换至 <code>stdio</code> 模式并轮换敏感凭证。</p>
+
+    <figure>
+      <img src="images/chart_02_ui_tars_cvss10_supply_chain.png" alt="字节UI-TARS满分漏洞与npm补丁断层">
+      <figcaption>图 2：UI-TARS MCP 组件三大高危漏洞与 npm 补丁断层核查</figcaption>
+    </figure>
+
+    <h2>三、英伟达开源多虚拟机沙盒框架 NOCA 登顶 Product Hunt #1</h2>
+    <p>12 月 30 日，英伟达开源的 <strong>NVIDIA NOCA</strong>（Apache 2.0，<strong>14,506 星</strong>）登顶 Product Hunt 当日第一，为大规模桌面操控 Agent 提供多虚拟机强隔离沙盒底座，且完全模型无关，支持自由接入 Nemotron、Gemma、Claude 或 GPT。</p>
+
+    <h2>四、端侧语音极限瘦身：254 KB 跑进单片机 + 34 MB 干翻 Whisper</h2>
+    <p>开源社区同步迎来端侧语音双杀：纯 C99 编写的 <strong>Kanti Tiny</strong>（仅 <strong>254 KB</strong>，HN 217 分）可直接烧录进 ESP32-C3 单片机或浏览器 WASM 离线发声；Telegram 开源的 <strong>TinyASR</strong>（约 <strong>34 MB</strong>，6,670 星）支持 <strong>75 种语言</strong>离线语音转文字，公开基准多语种表现反超数 GB 级 Whisper Large v3。</p>
+
+    <figure>
+      <img src="images/chart_03_noca_and_tiny_voice_models.png" alt="NOCA与端侧极小语音模型体积对比">
+      <figcaption>图 3：NVIDIA NOCA 多虚拟机沙盒与 Kanti Tiny / Telegram TinyASR 端侧瘦身对比</figcaption>
+    </figure>
+
+    <div class="sources">
+      <strong>参考来源：</strong>
+      <a href="https://indianexpress.com/article/technology/artificial-intelligence/google-gemini-4-breach-anthropic-cyberattack-ai-espionage-11028178/" target="_blank">The Indian Express</a> ·
+      <a href="https://punchng.com/anthropic-blocks-cyberattack-after-google-ai-hack-says-ceo/" target="_blank">Punch / AFP</a> ·
+      <a href="https://seekingalpha.com/news/4687803-anthropics-amodei-says-ai-security-must-take-priority-over-faster-model-development" target="_blank">Seeking Alpha</a> ·
+      <a href="https://www.scworld.com/brief/critical-vulnerability-in-bytedance-ai-tool-ui-tars-exploited-in-the-wild" target="_blank">SC Media</a> ·
+      <a href="https://hivesecurity.gitlab.io/blog/ui-tars-cve-2026-81735-npm-patch-gap/" target="_blank">Hive Security</a> ·
+      <a href="https://school.prizmai.app/articles/a8f8ecf1" target="_blank">Prizm AI</a> ·
+      <a href="https://devhunt.org/news/2026-12-30" target="_blank">DevHunt Daily</a>
+    </div>
+  </article>
+
+  <article id="panel-xhs" class="panel xhs-panel">
+    <h1>🚨2026收官日AI圈炸锅！Anthropic拦下黑客、开源Agent爆10分漏洞、254KB语音模型跑进单片机！</h1>
+    <p>2026最后一天，AI圈用「一半惊悚、一半硬核」收尾🤯 30秒速览跨年前最后4条猛料👇</p>
+
+    <h3>1️⃣ Anthropic 证实圣诞周拦下黑客！CEO喊话安全优先⚠️</h3>
+    <ul>
+      <li>继 Google、Mistral 后，Anthropic CEO Dario Amodei 证实圣诞周同样挫败类似入侵企图</li>
+      <li>直言防住攻击仍「带有很大运气成分」，呼吁整个行业把安全放在竞速发模型之前！</li>
+    </ul>
+    <figure><img src="images/chart_01_three_labs_security_pivot.png" alt="配图1"></figure>
+
+    <h3>2️⃣ 字节开源 Agent 项目 UI-TARS 爆 10.0 满分漏洞遭利用😱</h3>
+    <ul>
+      <li>曾获 <strong>39,600 星</strong>的 <code>UI-TARS-desktop</code> 爆出 CVSS 10.0 无认证远程命令执行漏洞（<strong>CVE-2026-81735</strong>）</li>
+      <li>7月 GitHub 已修但从未发版到 npm，11月仓库已归档，8月底至今仍有 <strong>86,603 次</strong>下载！用过的开发者快切回 <code>stdio</code> 并轮换密钥！</li>
+    </ul>
+    <figure><img src="images/chart_02_ui_tars_cvss10_supply_chain.png" alt="配图2"></figure>
+
+    <h3>3️⃣ 英伟达开源 NOCA 登顶 Product Hunt #1（14,506 星）🔥</h3>
+    <ul>
+      <li>多虚拟机强隔离沙盒底座，专治桌面 Agent 越权失控，模型无关（Nemotron / Gemma / Claude / GPT 随便接）</li>
+    </ul>
+
+    <h3>4️⃣ 端侧语音极限瘦身：254 KB 跑进单片机 + 34 MB 干翻 Whisper⚡</h3>
+    <ul>
+      <li><strong>Kanti Tiny（254 KB）</strong>：纯 C99 英文神经 TTS，直接烧进 ESP32-C3 单片机或浏览器 WASM 离线发声</li>
+      <li><strong>Telegram TinyASR（34 MB，6,670 星）</strong>：支持 <strong>75 种语言</strong>离线转文字，多语种表现反超数 GB 级 Whisper Large v3！</li>
+    </ul>
+    <figure><img src="images/chart_03_noca_and_tiny_voice_models.png" alt="配图3"></figure>
+
+    <p>💬 2027 年你最期待「绝对安全的沙盒 Agent」还是「完全断网的端侧 AI」？评论区许个愿👇</p>
+    <div class="tags">#AI资讯 #人工智能 #Anthropic #英伟达 #开源项目 #AIAgent #端侧AI #科技前沿 #每日AI速递</div>
+  </article>
+</main>
+
+<script>
+  let currentTab = 'wechat';
+  function switchTab(tab) {
+    currentTab = tab;
+    document.getElementById('panel-wechat').classList.toggle('active', tab === 'wechat');
+    document.getElementById('panel-xhs').classList.toggle('active', tab === 'xhs');
+    document.getElementById('btn-wechat').className = 'tab-btn' + (tab === 'wechat' ? ' active-wechat' : '');
+    document.getElementById('btn-xhs').className = 'tab-btn' + (tab === 'xhs' ? ' active-xhs' : '');
+  }
+  function copyActive() {
+    const el = document.getElementById(currentTab === 'wechat' ? 'panel-wechat' : 'panel-xhs');
+    navigator.clipboard.writeText(el.innerText).then(() => {
+      const btn = document.querySelector('.copy-btn');
+      const old = btn.textContent;
+      btn.textContent = '已复制 ✓';
+      setTimeout(() => btn.textContent = old, 1800);
+    });
+  }
+</script>
+</body>
+</html>
