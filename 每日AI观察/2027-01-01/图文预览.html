@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027-01-01 每日 AI 图文预览（公众号 + 小红书）</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --ink: #14181f;
+    --muted: #64748b;
+    --accent: #2563eb;
+    --xhs: #ff2442;
+    --border: #e2e8f0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Noto Sans SC", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.75;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .brand { font-weight: 700; font-size: 16px; }
+  .tabs { display: flex; gap: 8px; }
+  .tab-btn {
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--ink);
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .15s ease;
+  }
+  .tab-btn.active-wechat { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .tab-btn.active-xhs { background: var(--xhs); color: #fff; border-color: var(--xhs); }
+  .copy-btn {
+    border: none;
+    background: #0f172a;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .copy-btn:hover { opacity: 0.9; }
+  main {
+    max-width: 780px;
+    margin: 28px auto 64px;
+    padding: 0 18px;
+  }
+  .panel {
+    display: none;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 36px 40px;
+    box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+  }
+  .panel.active { display: block; }
+  .xhs-panel { max-width: 520px; margin: 0 auto; padding: 28px 26px; }
+  h1 { font-size: 26px; line-height: 1.38; margin: 0 0 18px; }
+  .xhs-panel h1 { font-size: 21px; }
+  h2 {
+    font-size: 19px;
+    margin: 30px 0 12px;
+    padding-left: 12px;
+    border-left: 4px solid var(--accent);
+  }
+  .xhs-panel h3 {
+    font-size: 16px;
+    margin: 22px 0 8px;
+    color: #0f172a;
+  }
+  p { margin: 0 0 14px; font-size: 15.5px; color: #1f2937; }
+  ul { padding-left: 20px; margin: 0 0 16px; }
+  li { margin-bottom: 8px; font-size: 15px; }
+  figure { margin: 22px 0; text-align: center; }
+  figure img {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    display: block;
+  }
+  figcaption {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+  .meta {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 22px;
+    padding-bottom: 14px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .tags {
+    margin-top: 18px;
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .sources {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .sources a { color: var(--accent); text-decoration: none; }
+  .sources a:hover { text-decoration: underline; }
+  @media (max-width: 600px) {
+    .panel { padding: 22px 18px; }
+    h1 { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">2027-01-01 每日 AI 图文预览</div>
+  <div class="tabs">
+    <button id="btn-wechat" class="tab-btn active-wechat" onclick="switchTab('wechat')">微信公众号版</button>
+    <button id="btn-xhs" class="tab-btn" onclick="switchTab('xhs')">小红书笔记版</button>
+  </div>
+  <button class="copy-btn" onclick="copyActive()">一键复制当前正文</button>
+</header>
+
+<main>
+  <article id="panel-wechat" class="panel active">
+    <h1>马斯克放开年王炸 Grok 5、Google 元旦悄悄涨价翻倍、中国《人工智能法》草案全文落地：2027 第一天的 AI 圈四记重锤</h1>
+    <div class="meta">日期：2027 年 1 月 1 日 · 2027 开年首日 X（推特）与全球 AI 圈高价值动态</div>
+
+    <p>2027 年的第一天，全球 AI 圈在模型、价格、立法、基础设施四条战线同时换挡：SpaceX 开启 Grok 5 Beta、Google 将 Gemini Flash API 价格翻倍、中国《人工智能法（草案）》81 条全文公开，腾讯云则预览了 60 毫秒冷启动的开源微虚拟机沙盒 Cube Sandbox 1.0。</p>
+
+    <h2>一、马斯克开年甩王炸：Grok 5 Beta 杀入全球前三，350 个 Agent 造出旧金山赛车游戏</h2>
+    <p>SpaceX Super Intelligence 12 月 31 日向 Ultra 订阅者与受邀者开放 <strong>Grok 5 Beta</strong>。Artificial Analysis 独立实测确认其 Intelligence Index 拿下 <strong>60 分</strong>（较上代 Grok 4.7 的 34 分暴涨 26 分），反超 Gemini 4 Neon（59 分），并在知识工作 Agent 榜 <strong>AA-Briefcase</strong> 上以 <strong>1,822 Elo</strong> 夺得第一。标准 API 定价为 <strong>2 美元/6 美元</strong>（Beta 期打 5 折），演示中调度超 <strong>350 个并行 Agent</strong> 搭建出完整旧金山 3D 赛车游戏。</p>
+
+    <figure>
+      <img src="images/chart_01_grok5_beta_benchmarks.png" alt="Grok 5 Beta 独立基准得分与能力拆解">
+      <figcaption>图 1：Artificial Analysis 前沿模型指数排名与 Grok 5 Beta 核心实测指标</figcaption>
+    </figure>
+
+    <h2>二、2027 元旦「Token 通胀」第一枪：Google 1 月 1 日起将 Gemini Flash API 价格直接翻倍</h2>
+    <p>2027 年 1 月 1 日起，Google 正式结束推广价，将 <strong>Gemini 3.8 Flash / 3.6 Flash</strong> 标准输入从 <strong>0.75 → 1.50 美元</strong>、输出从 <strong>3.75 → 7.50 美元</strong>（每百万 Token），Batch、缓存读写与 Flash TTS 音频输出（9 → 18 美元）同步翻倍，仅 <strong>Flash-Lite</strong> 维持 0.30/2.50 美元原价。</p>
+
+    <figure>
+      <img src="images/chart_02_gemini_flash_price_doubled.png" alt="Google Gemini Flash API 涨价前后对比">
+      <figcaption>图 2：Gemini Flash API 元旦涨价前后价格对比与开发者止血路线</figcaption>
+    </figure>
+
+    <h2>三、中国《人工智能法（草案）》81 条全文公开：最高罚 1,000 万，明确 Agent 法律归属</h2>
+    <p>草案全文公开征求意见至 <strong>2027 年 1 月 29 日</strong>：针对四类极端风险（首位即自主逃逸与操纵人类）提出严格管控，特别严重违法最高罚企业 <strong>1,000 万元</strong>并可责令销毁系统；第 27 条明确 <strong>AI Agent 的要约/承诺默认视同用户本人意思表示</strong>；免费开源开发者充分告知风险后享有安全港保护；第 71 条设立对等反制条款。</p>
+
+    <h2>四、腾讯云预览开源 Agent 沙盒 Cube Sandbox 1.0：60 毫秒冷启动，百亿次调用背书</h2>
+    <p>腾讯云预告开源项目 <strong>Cube Sandbox 1.0</strong>（Apache 2.0，GitHub 约 <strong>13,800 星</strong>，底层支撑约 <strong>100 亿次</strong>生产调用）：基于 RustVMM + KVM 独立内核微虚拟机，裸金属单沙盒冷启动平均<strong>低于 60 毫秒</strong>，支持不停机快照（180.8 ms）、本地恢复（149.1 ms）与空闲挂起跨节点重建。</p>
+
+    <figure>
+      <img src="images/chart_03_china_ai_law_and_cube_sandbox.png" alt="中国人工智能法草案核心条款与腾讯云Cube Sandbox 1.0实测">
+      <figcaption>图 3：中国《人工智能法（草案）》核心条款 vs 腾讯云 Cube Sandbox 1.0 延迟实测</figcaption>
+    </figure>
+
+    <div class="sources">
+      <strong>参考来源：</strong>
+      <a href="https://www.invenglobal.com/articles/30693/there-is-now-a-clear-path-to-1-musk-touts-spacexs-grok-5" target="_blank">Inven Global</a> ·
+      <a href="https://explainx.ai/blog/grok-5-beta-ultra-60-intelligence-index-tesla-spacex-benchmarks-claimed-vs-verified-december-2026" target="_blank">ExplainX</a> ·
+      <a href="https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027" target="_blank">AI Weekly</a> ·
+      <a href="https://n8nlab.io/news/google-doubles-gemini-flash-api-prices" target="_blank">n8n Lab</a> ·
+      <a href="https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures" target="_blank">The Next Web</a> ·
+      <a href="https://cellcog.ai/blog/china-draft-ai-law/" target="_blank">CellCog</a> ·
+      <a href="https://www.morningstar.com/news/pr-newswire/20261231cn27327/tencent-cloud-previews-cube-sandbox-10-an-open-source-sandbox-platform-for-ai-agents-at-scale" target="_blank">PR Newswire / Tencent Cloud</a>
+    </div>
+  </article>
+
+  <article id="panel-xhs" class="panel xhs-panel">
+    <h1>🚀2027元旦开局王炸！马斯克发Grok 5、Google API直接翻倍、中国《人工智能法》草案公开！</h1>
+    <p>新年快乐🎉 2027年第一天，AI圈一秒钟没歇着，直接甩出4记重锤🤯 30秒速览开年必看4件事👇</p>
+
+    <h3>1️⃣ 马斯克放大招！Grok 5 Beta 杀回全球前三🔥</h3>
+    <ul>
+      <li>Artificial Analysis 独立实测 <strong>60 分</strong>（较上代暴涨 26 分），并在办公 Agent 榜 <strong>AA-Briefcase 拿第 1（1,822 Elo）</strong></li>
+      <li>API 定价 <strong>$2 / $6</strong>（Beta 期打 5 折），实测 118 tokens/s；演示调度 <strong>350+ Agent</strong> 搭出整座旧金山赛车游戏！</li>
+    </ul>
+    <figure><img src="images/chart_01_grok5_beta_benchmarks.png" alt="配图1"></figure>
+
+    <h3>2️⃣ 2027「Token通胀」第一枪：Google 元旦起把 Gemini Flash 价格翻倍💸</h3>
+    <ul>
+      <li>今天起 <strong>Gemini 3.8 / 3.6 Flash</strong> 输入 $0.75→<strong>$1.50</strong>、输出 $3.75→<strong>$7.50</strong>，Batch 与 TTS（$9→$18）同步翻倍</li>
+      <li>唯一没涨的是 <strong>Flash-Lite（$0.30/$2.50）</strong>，高频 Agent 与分类任务建议立刻切换降本！</li>
+    </ul>
+    <figure><img src="images/chart_02_gemini_flash_price_doubled.png" alt="配图2"></figure>
+
+    <h3>3️⃣ 中国《人工智能法（草案）》81条全文公开⚖️</h3>
+    <ul>
+      <li>征求意见至 <strong>1月29日</strong>：特别严重违法最高罚 <strong>1,000 万</strong>并可责令销毁系统；开源模型充分告知风险享有安全港</li>
+      <li>第 27 条明确：<strong>AI Agent 对外作出的要约或承诺，默认算你本人答应的！</strong></li>
+    </ul>
+
+    <h3>4️⃣ 腾讯云预览开源 Agent 沙盒 Cube Sandbox 1.0⚡</h3>
+    <ul>
+      <li>Apache 2.0 开源（13,800 星，底层扛过 100 亿次调用），RustVMM+KVM 微虚拟机冷启动 <strong>&lt;60ms</strong>，支持不停机快照与分支克隆</li>
+    </ul>
+    <figure><img src="images/chart_03_china_ai_law_and_cube_sandbox.png" alt="配图3"></figure>
+
+    <p>💬 如果法律规定「AI Agent 答应的事默认算你本人答应的」，2027 你还敢让它自动帮你回客户消息或下单吗？评论区聊聊👇</p>
+    <div class="tags">#AI资讯 #2027开年 #Grok5 #马斯克 #GoogleGemini #人工智能法 #AIAgent #开源项目 #每日AI速递</div>
+  </article>
+</main>
+
+<script>
+  let currentTab = 'wechat';
+  function switchTab(tab) {
+    currentTab = tab;
+    document.getElementById('panel-wechat').classList.toggle('active', tab === 'wechat');
+    document.getElementById('panel-xhs').classList.toggle('active', tab === 'xhs');
+    document.getElementById('btn-wechat').className = 'tab-btn' + (tab === 'wechat' ? ' active-wechat' : '');
+    document.getElementById('btn-xhs').className = 'tab-btn' + (tab === 'xhs' ? ' active-xhs' : '');
+  }
+  function copyActive() {
+    const el = document.getElementById(currentTab === 'wechat' ? 'panel-wechat' : 'panel-xhs');
+    navigator.clipboard.writeText(el.innerText).then(() => {
+      const btn = document.querySelector('.copy-btn');
+      const old = btn.textContent;
+      btn.textContent = '已复制 ✓';
+      setTimeout(() => btn.textContent = old, 1800);
+    });
+  }
+</script>
+</body>
+</html>
